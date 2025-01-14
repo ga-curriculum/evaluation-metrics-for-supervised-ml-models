@@ -11,14 +11,14 @@
 
 ---
 
-### 1. Introduction to Model Evaluation
+## 1. Introduction to Model Evaluation
 ---
 
 Model evaluation is the process of assessing how well a machine learning model performs on unseen data. It is a crucial step in machine learning that helps determine whether the model is suitable for deployment or requires further tuning.
 
 ---
 
-## **Purpose of Model Evaluation**
+### **Purpose of Model Evaluation**
 1. **Assess Performance:** Evaluate the accuracy and reliability of predictions.
 2. **Generalization:** Determine how well the model generalizes to new, unseen data.
 3. **Compare Models:** Compare different models to select the best-performing one.
