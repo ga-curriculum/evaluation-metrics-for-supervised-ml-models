@@ -33,7 +33,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
 
 - [Accuracy Metric](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Lesson_on_Accuracy.md)
-- [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/edit/main/microlesson-01/Precision_Recall_F1_Score.md)
+- [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Precision_Recall_F1_Score.md)
 - Specificity
 - ROC-AUC Curve
 - Precision-Recall Curve
