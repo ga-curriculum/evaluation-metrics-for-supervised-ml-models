@@ -34,10 +34,7 @@ Suppose you are building a model to classify whether an email is **spam (positiv
 
 The accuracy is calculated as:
 
-\[
-\text{Accuracy} = \frac{\text{TP} + \text{TN}}{\text{TP} + \text{TN} + \text{FP} + \text{FN}} = \frac{40 + 50}{40 + 50 + 5 + 5} = \frac{90}{100} = 0.9 = 90\%
-\]
-
+Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 + 5) Accuracy = 90 / 100 = 0.9 = 90%
 ---
 
 #### **Advantages of Accuracy**
