@@ -11,7 +11,6 @@
 
 ---
 
-
 ### 1. Introduction to Model Evaluation
 ---
 
@@ -26,7 +25,10 @@ Model evaluation is the process of assessing how well a machine learning model p
 4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
 5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
+---
+
 ### 2. Evaluation Metrics for Classification Models
+
 #### 2.1 Binary Classification Metrics
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.
 
@@ -37,21 +39,33 @@ Binary classification is a type of classification task where the output is limit
 - Precision-Recall Curve
 - Log Loss (Cross-Entropy Loss)
 
+---
+
 #### 2.2 Multiclass Classification Metrics
-- Confusion Matrix for Multiclass
-- Macro, Micro, and Weighted F1 Scores
-- Multiclass ROC and AUC
-- Hamming Loss
+Multiclass classification refers to tasks where the model predicts one of three or more classes. Evaluating the performance of multiclass classification models requires metrics that account for predictions across multiple classes.
+
+- **Confusion Matrix for Multiclass:** A generalization of the confusion matrix to handle multiple classes. Each row corresponds to an actual class, and each column corresponds to a predicted class.
+- **Macro, Micro, and Weighted F1 Scores:** Variants of the F1 score that aggregate results across multiple classes.
+  - Macro: Averages F1 scores across classes without weighting.
+  - Micro: Aggregates contributions of all classes to compute a single F1 score.
+  - Weighted: Averages F1 scores weighted by the number of instances in each class.
+- **Multiclass ROC and AUC:** Evaluates model performance for multiclass predictions by computing a one-vs-rest curve for each class.
+- **Hamming Loss:** Measures the fraction of incorrect labels compared to the total number of labels.
+
+---
 
 #### 2.3 Imbalanced Dataset Challenges
-- Class Imbalance Impact on Metrics
-- Adjusted Metrics for Imbalanced Data (e.g., Weighted Precision)
+- **Class Imbalance Impact on Metrics:** Imbalanced datasets can distort metrics like accuracy, making them unreliable.
+- **Adjusted Metrics for Imbalanced Data:** Use metrics like weighted precision, recall, and F1 scores to account for class imbalance.
+
+---
 
 ### 3. Evaluation Metrics for Regression Models
+Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
+
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
 - Mean Absolute Percentage Error (MAPE)
 - R-Squared and Adjusted R-Squared
 - Explained Variance Score
-
