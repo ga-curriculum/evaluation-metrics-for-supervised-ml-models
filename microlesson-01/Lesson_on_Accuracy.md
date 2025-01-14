@@ -1,4 +1,4 @@
-### **Lesson on Accuracy**
+## **Accuracy**
 
 ---
 
