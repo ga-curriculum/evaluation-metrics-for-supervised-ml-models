@@ -10,9 +10,7 @@
 #### **Formula**
 The formula for **Accuracy** is:
 
-\[
-\text{Accuracy} = \frac{\text{True Positives (TP)} + \text{True Negatives (TN)}}{\text{True Positives (TP)} + \text{True Negatives (TN)} + \text{False Positives (FP)} + \text{False Negatives (FN)}}
-\]
+Accuracy = (TP + TN) / (TP + TN + FP + FN)
 
 Where:
 - **TP (True Positive):** Correctly predicted positive instances.
