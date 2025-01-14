@@ -23,7 +23,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 1. **Assess Performance:** Evaluate the accuracy and reliability of predictions.
 2. **Generalization:** Determine how well the model generalizes to new, unseen data.
 3. **Compare Models:** Compare different models to select the best-performing one.
-4. **Avoid Overfitting/Underfitting:** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
+4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
 5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
 ### 2. Evaluation Metrics for Classification Models
