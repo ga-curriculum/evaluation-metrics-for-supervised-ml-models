@@ -11,12 +11,6 @@
 
 ---
 
-## Course Overview
-This course is designed to provide a comprehensive understanding of evaluation metrics used to assess the performance of supervised machine learning models. It covers both theoretical concepts and practical applications to help learners effectively evaluate models for classification and regression tasks.
-
----
-
-## Course Content
 
 ### 1. Introduction to Model Evaluation
 - Importance of Model Evaluation
