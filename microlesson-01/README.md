@@ -30,7 +30,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 ### 2. Evaluation Metrics for Classification Models
 
 #### 2.1 Binary Classification Metrics
-Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.
+Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of Confusion Matrix.
 
 - Accuracy
 - Precision, Recall, and F1 Score
