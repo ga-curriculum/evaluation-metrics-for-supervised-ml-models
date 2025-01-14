@@ -1,4 +1,3 @@
-
 ### **Lesson on Accuracy**
 
 ---
@@ -12,7 +11,7 @@
 The formula for **Accuracy** is:
 
 \[
-\text{Accuracy} = \frac{\text{TP} + \text{TN}}{\text{TP} + \text{TN} + \text{FP} + \text{FN}}
+\text{Accuracy} = \frac{\text{True Positives (TP)} + \text{True Negatives (TN)}}{\text{True Positives (TP)} + \text{True Negatives (TN)} + \text{False Positives (FP)} + \text{False Negatives (FN)}}
 \]
 
 Where:
@@ -34,6 +33,8 @@ Suppose you are building a model to classify whether an email is **spam (positiv
 - **True Negatives (TN):** 50 emails correctly classified as not spam.
 - **False Positives (FP):** 5 emails incorrectly classified as spam.
 - **False Negatives (FN):** 5 emails incorrectly classified as not spam.
+
+The accuracy is calculated as:
 
 \[
 \text{Accuracy} = \frac{\text{TP} + \text{TN}}{\text{TP} + \text{TN} + \text{FP} + \text{FN}} = \frac{40 + 50}{40 + 50 + 5 + 5} = \frac{90}{100} = 0.9 = 90\%
