@@ -31,11 +31,9 @@ Suppose you are building a model to classify whether an email is **spam (positiv
 - **True Negatives (TN):** 50 emails correctly classified as not spam.
 - **False Positives (FP):** 5 emails incorrectly classified as spam.
 - **False Negatives (FN):** 5 emails incorrectly classified as not spam.
-
-The accuracy is calculated as:
-
-Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 + 5) Accuracy = 90 / 100 = 0.9 = 90%
 ---
+The accuracy is calculated as:
+Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 + 5) Accuracy = 90 / 100 = 0.9 = 90%
 
 #### **Advantages of Accuracy**
 1. **Simplicity:** Easy to understand and compute.
