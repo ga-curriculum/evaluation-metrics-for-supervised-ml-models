@@ -36,6 +36,34 @@ Binary classification is a type of classification task where the output is limit
 - [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Precision_Recall_F1_Score.md)
 - [ROC-AUC Curve](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/roc_auc_documentation.md)
 
+# Update the Markdown content by removing the last metric ("Specificity") from the table.
+
+markdown_content = """
+## Classification Metrics
+
+This table summarizes key classification metrics, their best use cases, limitations, and scales.
+
+| **Metric**             | **Best Use**                                                    | **Limitation**                                          | **Scale**                 |
+|-------------------------|----------------------------------------------------------------|--------------------------------------------------------|---------------------------|
+| **Accuracy**           | Balanced datasets with equal class distribution.              | Not reliable for imbalanced datasets.                 | 0 to 1 (higher is better) |
+| **Precision**          | When false positives are costly (e.g., spam detection).        | Ignores false negatives, leading to incomplete evaluation. | 0 to 1 (higher is better) |
+| **Recall (Sensitivity)** | When false negatives are costly (e.g., disease detection).     | Ignores false positives, which can also be critical.   | 0 to 1 (higher is better) |
+| **F1 Score**           | Imbalanced datasets, balancing precision and recall.           | May not distinguish well when precision or recall is highly imbalanced. | 0 to 1 (higher is better) |
+| **ROC-AUC**            | Comparing models across thresholds for balanced datasets.      | Can be misleading for imbalanced datasets.            | 0 to 1 (higher is better) |
+
+---
+
+These metrics are commonly used to evaluate classification models. The choice of metric depends on the problem's context, class balance, and specific objectives.
+"""
+
+file_path = "/mnt/data/classification_metrics_updated.md"
+
+# Save the updated content to a new Markdown file.
+with open(file_path, "w") as file:
+    file.write(markdown_content)
+
+file_path
+
 
 ---
 
