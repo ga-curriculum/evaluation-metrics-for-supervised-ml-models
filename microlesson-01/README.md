@@ -53,7 +53,7 @@ This table summarizes key classification metrics, their best use cases, limitati
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
 - [Mean Absolute Error (MAE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Mean_Absolute_Error.md)
-- Mean Squared Error (MSE)
+- [Mean Squared Error (MSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Mean_Squared_Error.md)
 - Root Mean Squared Error (RMSE)
 - Mean Absolute Percentage Error (MAPE)
 - R-Squared and Adjusted R-Squared
