@@ -50,17 +50,6 @@ This table summarizes key classification metrics, their best use cases, limitati
 
 ---
 
-These metrics are commonly used to evaluate classification models. The choice of metric depends on the problem's context, class balance, and specific objectives.
-"""
-
----
-
-#### 2.3 Imbalanced Dataset Challenges
-- **Class Imbalance Impact on Metrics:** Imbalanced datasets can distort metrics like accuracy, making them unreliable.
-- **Adjusted Metrics for Imbalanced Data:** Use metrics like weighted precision, recall, and F1 scores to account for class imbalance.
-
----
-
 ### 3. Evaluation Metrics for Regression Models
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
