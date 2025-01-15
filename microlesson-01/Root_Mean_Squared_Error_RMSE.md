@@ -7,16 +7,13 @@ Root Mean Squared Error (RMSE) is one of the most commonly used metrics for eval
 ---
 
 ## Formula
-The formula for RMSE is:
 
-\[
-RMSE = \sqrt{\frac{1}{n} \sum_{i=1}^{n} (y_i - \hat{y}_i)^2}
-\]
+RMSE = sqrt( (1/n) * Σ(yᵢ - ŷᵢ)² )
 
 Where:
-- \(y_i\): Actual value
-- \(\hat{y}_i\): Predicted value
-- \(n\): Total number of data points
+- yᵢ: Actual value
+- ŷᵢ: Predicted value
+- n: Total number of data points
 
 ---
 
