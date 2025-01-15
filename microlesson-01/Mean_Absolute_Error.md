@@ -5,15 +5,13 @@ The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the p
 
 The formula for MAE is:
 
-\[
-MAE = \frac{1}{n} \sum_{i=1}^{n} |y_i - \hat{y}_i|
-\]
+MAE = (1/n) * Σ |y_i - ŷ_i|
 
-Where:
-- \( n \): The total number of data points.
-- \( y_i \): The actual value.
-- \( \hat{y}_i \): The predicted value.
 
+ Where:
+-n: The total number of data points.
+-y_i: The actual value.
+-ŷ_i: The predicted value.
 ## Key Characteristics
 - **Range**: MAE is always non-negative (\( MAE \geq 0 \)). A value of 0 indicates perfect predictions.
 - **Units**: The error is expressed in the same units as the target variable.
