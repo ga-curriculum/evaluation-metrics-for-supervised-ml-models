@@ -7,7 +7,7 @@
 - Understand the importance of evaluating machine learning models.
 - Learn about key metrics for both classification and regression tasks.
 - Be able to select and interpret metrics based on the task and dataset.
-- Develop a strong theoretical foundation to assess supervised ML models.
+- Develop a strong  foundation to assess supervised ML models.
 
 ---
 
