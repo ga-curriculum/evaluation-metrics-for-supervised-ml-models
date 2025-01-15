@@ -29,7 +29,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 
 ### 2. Evaluation Metrics for Classification Models
 
-#### 2.1 Binary Classification Metrics
+#### 2.1 Classification Metrics
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
 
 - [Accuracy Metric](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Lesson_on_Accuracy.md)
@@ -52,28 +52,6 @@ This table summarizes key classification metrics, their best use cases, limitati
 
 These metrics are commonly used to evaluate classification models. The choice of metric depends on the problem's context, class balance, and specific objectives.
 """
-
-file_path = "/mnt/data/classification_metrics_updated.md"
-
-# Save the updated content to a new Markdown file.
-with open(file_path, "w") as file:
-    file.write(markdown_content)
-
-file_path
-
-
----
-
-#### 2.2 Multiclass Classification Metrics
-Multiclass classification refers to tasks where the model predicts one of three or more classes. Evaluating the performance of multiclass classification models requires metrics that account for predictions across multiple classes.
-
-- **Confusion Matrix for Multiclass:** A generalization of the confusion matrix to handle multiple classes. Each row corresponds to an actual class, and each column corresponds to a predicted class.
-- **Macro, Micro, and Weighted F1 Scores:** Variants of the F1 score that aggregate results across multiple classes.
-  - Macro: Averages F1 scores across classes without weighting.
-  - Micro: Aggregates contributions of all classes to compute a single F1 score.
-  - Weighted: Averages F1 scores weighted by the number of instances in each class.
-- **Multiclass ROC and AUC:** Evaluates model performance for multiclass predictions by computing a one-vs-rest curve for each class.
-- **Hamming Loss:** Measures the fraction of incorrect labels compared to the total number of labels.
 
 ---
 
