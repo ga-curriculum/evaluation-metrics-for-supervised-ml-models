@@ -7,7 +7,7 @@ Evaluation-Metrics-for-Supervised-ML-Models
 
 ## About
 
-tktk Write a short but descriptive summary of the content in this module.
+This session explores crucial evaluation metrics for supervised machine learning models, such as accuracy, precision, recall, F1 score, and ROC-AUC. It delves into methods to measure and interpret model performance effectively. Ideal for data enthusiasts, it builds a strong foundation in model evaluation techniques.
 
 ## Content
 
