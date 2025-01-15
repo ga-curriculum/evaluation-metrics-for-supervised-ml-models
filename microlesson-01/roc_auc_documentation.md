@@ -11,11 +11,10 @@ ROC-AUC measures the ability of a classifier to distinguish between classes by p
 The formulas for **True Positive Rate (TPR)** and **False Positive Rate (FPR)** are:
 
 - **True Positive Rate (TPR):**
-  $$ \text{TPR} = \frac{\text{TP}}{\text{TP} + \text{FN}} $$
+    TPR = TP / (TP + FN)
 
 - **False Positive Rate (FPR):**
-  $$ \text{FPR} = \frac{\text{FP}}{\text{FP} + \text{TN}} $$
-
+    FPR = FP / (FP + TN)
 
 Where:
 - **TPR**: True Positive Rate (Sensitivity)
