@@ -36,9 +36,6 @@ Binary classification is a type of classification task where the output is limit
 - [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Precision_Recall_F1_Score.md)
 - [ROC-AUC Curve](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/roc_auc_documentation.md)
 
-# Update the Markdown content by removing the last metric ("Specificity") from the table.
-
-markdown_content = """
 ## Classification Metrics
 
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
