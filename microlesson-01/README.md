@@ -34,10 +34,8 @@ Binary classification is a type of classification task where the output is limit
 
 - [Accuracy Metric](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Lesson_on_Accuracy.md)
 - [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Precision_Recall_F1_Score.md)
-- Specificity
-- ROC-AUC Curve
-- Precision-Recall Curve
-- Log Loss (Cross-Entropy Loss)
+- [ROC-AUC Curve](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/roc_auc_documentation.md)
+
 
 ---
 
