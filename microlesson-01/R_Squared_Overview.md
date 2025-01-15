@@ -63,7 +63,3 @@ Here, 60% of the variance in the dependent variable is explained by the model. T
 ## Conclusion
 R-Squared is a fundamental metric for assessing the fit of regression models. By understanding its value and limitations, you can better evaluate model performance and make informed decisions in model selection.
 
----
-
-## Conclusion
-R-Squared is a fundamental metric for assessing the fit of regression models. By understanding its value and limitations, you can better evaluate model performance and make informed decisions in model selection.
