@@ -46,12 +46,13 @@ Where:
 ## Example Calculation
 Consider a dataset with the following actual and predicted values:
 
-| Actual (\(y_i\)) | Predicted (\(\hat{y}_i\)) |
-|--------------------|----------------------------|
-| 3.0                | 2.8                        |
-| 4.5                | 4.2                        |
-| 5.0                | 5.5                        |
-| 6.0                | 6.8                        |
+| Actual Value (yᵢ)       | Predicted Value (ŷᵢ)          |
+|--------------------------|-------------------------------|
+| 3.0                      | 2.8                           |
+| 4.5                      | 4.2                           |
+| 5.0                      | 5.5                           |
+| 6.0                      | 6.8                           |
+
 
 1. Calculate the squared differences:
    \((3.0 - 2.8)^2 = 0.04\)
