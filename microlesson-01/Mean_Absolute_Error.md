@@ -9,11 +9,13 @@ MAE = (1/n) * Σ |y_i - ŷ_i|
 
 
  Where:
--n: The total number of data points.
+ 
+ n: The total number of data points.
 
--y_i: The actual value.
+ y_i: The actual value.
 
--ŷ_i: The predicted value.
+ ŷ_i: The predicted value.
+ 
 ## Key Characteristics
 - **Range**: MAE is always non-negative (\( MAE \geq 0 \)). A value of 0 indicates perfect predictions.
 - **Units**: The error is expressed in the same units as the target variable.
