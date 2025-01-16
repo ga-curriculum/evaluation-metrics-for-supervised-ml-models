@@ -56,4 +56,4 @@ Regression tasks involve predicting continuous values. Metrics to evaluate regre
 - [Mean Squared Error (MSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Mean_Squared_Error.md)
 - [Root Mean Squared Error (RMSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Root_Mean_Squared_Error_RMSE.md)
 - [R-Squared](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/R_Squared_Overview.md)
-- Explained Variance Score
+
