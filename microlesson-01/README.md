@@ -57,3 +57,11 @@ Regression tasks involve predicting continuous values. Metrics to evaluate regre
 - [Root Mean Squared Error (RMSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Root_Mean_Squared_Error_RMSE.md)
 - [R-Squared](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/R_Squared_Overview.md)
 
+| Metric Name             | Best Use                                                                                      | Limitation                                                                                   | Scale                                                                                         |
+|-------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Mean Absolute Error (MAE) | When interpretability is important and absolute errors are meaningful.                         | Less sensitive to outliers compared to other metrics.                                         | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
+| Mean Squared Error (MSE) | When large errors should be penalized more significantly than smaller ones.                     | Sensitive to outliers due to the squaring of errors.                                           | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
+| Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
+| R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
+
+
