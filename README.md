@@ -15,7 +15,7 @@ This session explores crucial evaluation metrics for supervised machine learning
 | ------ |:------------------:| ------ |
 | [Setup](./setup/README.md)                          | -- | Set up the development environment. |
 | [Concepts](./concepts/README.md)                    | -- | tktk Skills to cover                |
-| [Evaluation-Metrics-for-Supervised-ML-Models](./microlesson-01/README.md) | -- | tktk Skills to cover                |
+| [Evaluation-Metrics-for-Supervised-ML-Models](./microlesson-01/README.md) | -90 min- | tktk Skills to cover                |
 | [tktk Microlesson Name](./microlesson-02/README.md) | -- | tktk Skills to cover                |
 | **Total content**                                   | -- |                                     |
 
