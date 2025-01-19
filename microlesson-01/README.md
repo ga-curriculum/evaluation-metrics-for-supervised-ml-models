@@ -3,11 +3,15 @@
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
 
-**Learning objective:** By the end of this lesson, students will be able to 
-- Understand the importance of evaluating machine learning models.
-- Learn about key metrics for both classification and regression tasks.
-- Be able to select and interpret metrics based on the task and dataset.
-- Develop a strong  foundation to assess supervised ML models.
+**Learning objective:** 
+
+By the end of this lesson, students will be able to:
+
+- Explain the importance of evaluating machine learning models, highlighting their role in improving predictive performance and decision-making.  
+- Identify key metrics for evaluating both classification and regression tasks, such as accuracy, precision, recall, F1-score, mean squared error, and R-squared.  
+- Analyze machine learning tasks and datasets to determine the most appropriate evaluation metrics for the context.  
+- Interpret evaluation metrics to assess the performance of supervised machine learning models in real-world applications.  
+- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.  
 
 ---
 
@@ -25,6 +29,13 @@ Model evaluation is the process of assessing how well a machine learning model p
 4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
 5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
+### **Discussion: Importance of Model Evaluation**
+
+  - Why is model evaluation critical in ensuring the success of machine learning projects?
+  - How does evaluating a model's performance on unseen data help prevent issues such as overfitting and underfitting?
+  - Can you think of real-world scenarios where poor model evaluation could lead to negative outcomes? What lessons can be learned from such cases?
+  - What are some common challenges encountered during model evaluation, and how might they be addressed?
+
 ---
 
 ### 2. Evaluation Metrics for Classification Models
@@ -32,9 +43,232 @@ Model evaluation is the process of assessing how well a machine learning model p
 #### 2.1 Classification Metrics
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
 
-- [Accuracy Metric](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Lesson_on_Accuracy.md)
-- [Precision, Recall, and F1 Score](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Precision_Recall_F1_Score.md)
-- [ROC-AUC Curve](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/roc_auc_documentation.md)
+## **Accuracy Metric**
+
+---
+
+#### **Definition**
+**Accuracy** is one of the simplest and most commonly used metrics for evaluating the performance of a classification model. It measures the proportion of correctly classified instances (both true positives and true negatives) out of the total number of predictions.
+
+---
+
+#### **Formula**
+The formula for **Accuracy** is:
+
+Accuracy = (TP + TN) / (TP + TN + FP + FN)
+
+Where:
+- **TP (True Positive):** Correctly predicted positive instances.
+- **TN (True Negative):** Correctly predicted negative instances.
+- **FP (False Positive):** Incorrectly predicted positive instances.
+- **FN (False Negative):** Incorrectly predicted negative instances.
+
+---
+
+#### **How It Works**
+Accuracy is calculated as the ratio of correctly classified instances (TP + TN) to the total number of instances in the dataset. It provides a quick snapshot of how often the model is right.
+
+---
+
+#### **Example**
+Suppose you are building a model to classify whether an email is **spam (positive)** or **not spam (negative)**. You test the model on a dataset of 100 emails, and the results are as follows:
+- **True Positives (TP):** 40 emails correctly classified as spam.
+- **True Negatives (TN):** 50 emails correctly classified as not spam.
+- **False Positives (FP):** 5 emails incorrectly classified as spam.
+- **False Negatives (FN):** 5 emails incorrectly classified as not spam.
+---
+The accuracy is calculated as:
+Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 + 5) Accuracy = 90 / 100 = 0.9 = 90%
+
+#### **Advantages of Accuracy**
+1. **Simplicity:** Easy to understand and compute.
+2. **General Applicability:** Works well for balanced datasets.
+3. **Single Metric Summary:** Provides an overall view of model performance.
+
+---
+
+#### **Limitations of Accuracy**
+1. **Not Suitable for Imbalanced Datasets:** Accuracy can be misleading when one class dominates the dataset.
+   - Example: In a dataset with 95% negative instances, a model that always predicts "negative" would have 95% accuracy but is not useful.
+2. **Does Not Differentiate Between Types of Errors:** Treats false positives and false negatives equally, which might not align with real-world requirements.
+
+---
+
+#### **When to Use Accuracy**
+- **Balanced Datasets:** Accuracy works well when the dataset has an equal distribution of classes.
+- **When All Errors Are Equally Costly:** Accuracy is useful when false positives and false negatives have similar impacts.
+
+---
+
+#### **Alternatives to Accuracy**
+When accuracy is not suitable, consider the following metrics:
+- **Precision:** Focuses on minimizing false positives.
+- **Recall:** Focuses on minimizing false negatives.
+- **F1 Score:** Balances precision and recall, especially useful for imbalanced datasets.
+
+---
+
+#### **Key Takeaways**
+1. Accuracy is a straightforward metric to evaluate classification models.
+2. It is best suited for balanced datasets and when all types of errors are equally important.
+3. It should be complemented with other metrics like precision, recall, or F1 score for imbalanced datasets or when error types matter.
+
+
+### **Precision, Recall, and F1 Score**
+
+---
+
+#### **1. Precision**
+
+**Definition**:  
+Precision measures the proportion of correctly predicted positive observations out of all observations predicted as positive.
+
+**Formula**:  
+```
+Precision = TP / (TP + FP)
+```
+
+Where:
+- **TP (True Positive):** Correctly predicted positive instances.
+- **FP (False Positive):** Instances incorrectly predicted as positive.
+
+**Use Case**:  
+Precision is useful when the cost of false positives is high, such as in spam detection, where incorrectly marking legitimate emails as spam can be problematic.
+
+**Example**:  
+If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
+- **TP = 80**, **FP = 20**
+- Precision = 80 / (80 + 20) = 0.8 = 80%
+
+---
+
+#### **2. Recall (Sensitivity or True Positive Rate)**
+
+**Definition**:  
+Recall measures the proportion of correctly predicted positive observations out of all actual positive observations.
+
+**Formula**:  
+```
+Recall = TP / (TP + FN)
+```
+
+Where:
+- **TP (True Positive):** Correctly predicted positive instances.
+- **FN (False Negative):** Instances incorrectly predicted as negative.
+
+**Use Case**:  
+Recall is critical when missing positive instances has severe consequences, such as in disease diagnosis, where failing to detect a condition can be life-threatening.
+
+**Example**:  
+If there are 100 spam emails and the model correctly identifies 80 of them, but misses 20:
+- **TP = 80**, **FN = 20**
+- Recall = 80 / (80 + 20) = 0.8 = 80%
+
+---
+
+#### **3. F1 Score**
+
+**Definition**:  
+The F1 Score is the harmonic mean of Precision and Recall. It balances the trade-off between Precision and Recall, especially useful when the dataset is imbalanced.
+
+**Formula**:  
+```
+F1 Score = 2 * (Precision * Recall) / (Precision + Recall)
+```
+
+**Use Case**:  
+The F1 Score is ideal when both false positives and false negatives are equally costly, such as in fraud detection.
+
+**Example**:  
+If Precision = 80% and Recall = 70%, then:
+- F1 Score = 2 * (0.8 * 0.7) / (0.8 + 0.7) = 0.746 = 74.6%
+
+---
+
+### **Comparison Table**
+
+| Metric      | Focus                                  | Formula                     | Best Use Case                          |
+|-------------|----------------------------------------|-----------------------------|----------------------------------------|
+| Precision   | Minimizing False Positives             | `TP / (TP + FP)`            | When false positives are costly (e.g., spam detection). |
+| Recall      | Minimizing False Negatives             | `TP / (TP + FN)`            | When false negatives are costly (e.g., disease diagnosis). |
+| F1 Score    | Balancing Precision and Recall         | `2 * (Precision * Recall) / (Precision + Recall)` | When both false positives and false negatives are important. |
+
+---
+
+### **Key Takeaways**
+- **Precision** focuses on the accuracy of positive predictions.
+- **Recall** ensures that all actual positives are captured.
+- **F1 Score** provides a balanced metric when Precision and Recall need to be optimized together.
+
+
+## ROC-AUC (Receiver Operating Characteristic - Area Under Curve)
+
+**Definition**:  
+ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
+
+---
+
+### Formula:
+
+The formulas for **True Positive Rate (TPR)** and **False Positive Rate (FPR)** are:
+
+- **True Positive Rate (TPR):**
+    TPR = TP / (TP + FN)
+
+- **False Positive Rate (FPR):**
+    FPR = FP / (FP + TN)
+
+Where:
+- **TPR**: True Positive Rate (Sensitivity)
+- **FPR**: False Positive Rate
+
+---
+
+### Best Use:
+- Comparing classification models across different thresholds.
+- Suitable for balanced datasets.
+
+---
+
+### Limitations:
+- May provide misleading results for highly imbalanced datasets.
+- Does not capture precision explicitly.
+
+---
+
+### Scale:
+- **Range**: 0 to 1 (Higher is better)
+  - AUC = 1: Perfect classifier.
+  - AUC = 0.5: No discriminative power (random guessing).
+
+---
+
+### Example:
+
+Imagine you are building a binary classification model to predict whether a tumor is malignant (1) or benign (0).  
+Your test set has the following actual labels and predicted probabilities:
+
+| **True Label** | **Predicted Probability** |
+|----------------|----------------------------|
+| 1              | 0.92                       |
+| 0              | 0.10                       |
+| 1              | 0.85                       |
+| 0              | 0.40                       |
+| 1              | 0.76                       |
+
+Steps:
+1. Sort predictions by probability and calculate True Positive Rate (TPR) and False Positive Rate (FPR) at various thresholds.
+2. Plot TPR against FPR to generate the ROC curve.
+3. Calculate the area under the curve (AUC).  
+   For this example, the AUC might be **0.93**, indicating that the model has a high ability to distinguish between malignant and benign cases.
+
+---
+
+### Key Points:
+- **High AUC** indicates better model performance in distinguishing between classes.
+- **Low AUC** suggests that the model may not perform well.
+- Useful for assessing binary classification models.
+
 
 
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
@@ -46,6 +280,27 @@ This table summarizes key classification metrics, their best use cases, limitati
 | **Recall (Sensitivity)** | When false negatives are costly (e.g., disease detection).     | Ignores false positives, which can also be critical.   | 0 to 1 (higher is better) |
 | **F1 Score**           | Imbalanced datasets, balancing precision and recall.           | May not distinguish well when precision or recall is highly imbalanced. | 0 to 1 (higher is better) |
 | **ROC-AUC**            | Comparing models across thresholds for balanced datasets.      | Can be misleading for imbalanced datasets.            | 0 to 1 (higher is better) |
+
+### **Exercise: Exploring Classification Metrics**
+
+- **Scenario Description:** Imagine you are working on a binary classification model to predict whether a customer will churn (1) or not churn (0). Your team has just completed the model's training phase and generated the following metrics from the evaluation process:
+
+  | **Metric**       | **Value** |
+  |-------------------|-----------|
+  | Accuracy          | 85%       |
+  | Precision         | 75%       |
+  | Recall            | 90%       |
+  | F1 Score          | 82%       |
+  | ROC-AUC           | 0.88      |
+
+- **Discussion Questions:**
+  - Based on the metrics provided, what can you infer about the model's performance? Which metric would you prioritize for this task, and why?
+  - If the cost of a false positive is higher than a false negative, which metric should be given more weight, and why?
+  - How might you interpret the high recall in the context of customer churn? What could be the trade-offs of this emphasis on recall?
+  - What does the ROC-AUC score indicate about the model's ability to distinguish between churn and non-churn customers across different thresholds?
+  - Suggest ways to improve the precision of this model without significantly compromising recall.
+
+- **Objective:** Through this exercise, students will analyze the provided metrics, discuss their implications, and recommend strategies for optimizing model evaluation based on the business context.
 
 ---
 
@@ -63,5 +318,42 @@ Regression tasks involve predicting continuous values. Metrics to evaluate regre
 | Mean Squared Error (MSE) | When large errors should be penalized more significantly than smaller ones.                     | Sensitive to outliers due to the squaring of errors.                                           | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
+
+### **Exercise: Interpreting Regression Metrics**
+
+- **Scenario Description:** Imagine you are building a regression model to predict house prices in a metropolitan area. After training the model, you obtain the following metrics:
+
+  | **Metric**            | **Value**   |
+  |------------------------|-------------|
+  | Mean Absolute Error (MAE)  | $3,500     |
+  | Mean Squared Error (MSE)   | $20,000,000 |
+  | Root Mean Squared Error (RMSE) | $4,472     |
+  | R-Squared              | 0.85        |
+
+- **Discussion Questions:**
+  - What does the Mean Absolute Error (MAE) tell you about the average error magnitude, and why might this be important for your stakeholders?
+  - The Mean Squared Error (MSE) is significantly larger than the MAE. What does this indicate about the presence of outliers in your data?
+  - Why is the Root Mean Squared Error (RMSE) a useful metric in this scenario? How does its interpretation differ from MAE and MSE?
+  - With an R-Squared value of 0.85, how well is the model explaining the variance in house prices? What might this indicate about features not included in the model?
+  - Based on these metrics, what steps would you take to improve the model's performance? Consider data preprocessing, feature engineering, or adjustments to the model itself.
+
+- **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
+
+### **Summary and Key Takeaways**
+
+#### **Summary**
+- Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
+- MAE offers a straightforward interpretation of average error magnitude, making it accessible for stakeholders.
+- MSE heavily penalizes larger errors, providing a more sensitive view of outliers in the data.
+- RMSE bridges interpretability and error magnitude by presenting the error in the same units as the dependent variable.
+- R-Squared measures how well the model explains the variance in the target variable but does not account for performance on unseen data.
+
+#### **Key Takeaways**
+- **MAE** is useful for understanding average prediction errors but may overlook large outliers.
+- **MSE** emphasizes large errors, making it valuable for datasets where outliers are critical to identify.
+- **RMSE** combines the advantages of MAE and MSE, providing an error magnitude in the target's units while still being sensitive to outliers.
+- **R-Squared** is an effective indicator of overall model fit but should be complemented with other metrics for a complete evaluation.
+- Selecting appropriate metrics depends on the specific goals of the model and the dataset characteristics, such as the presence of outliers or imbalanced error costs.
+
 
 
