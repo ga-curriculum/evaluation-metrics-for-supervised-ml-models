@@ -48,9 +48,7 @@
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
 - **[B. Key Takeaways](#b-key-takeaways)**  
--
--
--  # Evaluation Metrics for Supervised ML Models  
+
 
 ## Learning Objectives  
 By the end of this lesson, students will be able to:  
