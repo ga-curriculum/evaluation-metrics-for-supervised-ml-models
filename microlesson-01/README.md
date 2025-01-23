@@ -49,7 +49,20 @@
   - [2. Regression Metrics](#2-regression-metrics)  
 - **[B. Key Takeaways](#b-key-takeaways)**  
 -
--  ## Learning objective:
+-
+-  # Evaluation Metrics for Supervised ML Models  
+
+## Learning Objectives  
+By the end of this lesson, students will be able to:  
+- Explain the importance of evaluating machine learning models, highlighting their role in improving predictive performance and decision-making.  
+- Identify key metrics for evaluating both classification and regression tasks, such as accuracy, precision, recall, F1-score, mean squared error, and R-squared.  
+- Analyze machine learning tasks and datasets to determine the most appropriate evaluation metrics for the context.  
+- Interpret evaluation metrics to assess the performance of supervised machine learning models in real-world applications.  
+- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.  
+
+---
+
+## Learning objective:
 
 By the end of this lesson, students will be able to:
 
@@ -352,10 +365,212 @@ This table summarizes key classification metrics, their best use cases, limitati
 ### 3. Evaluation Metrics for Regression Models
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
-- [Mean Absolute Error (MAE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Mean_Absolute_Error.md)
-- [Mean Squared Error (MSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Mean_Squared_Error.md)
-- [Root Mean Squared Error (RMSE)](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Root_Mean_Squared_Error_RMSE.md)
-- [R-Squared](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/R_Squared_Overview.md)
+- **Mean Absolute Error (MAE)**
+- # Mean Absolute Error (MAE)
+
+## Definition
+The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the performance of regression models. It calculates the average absolute difference between the predicted values and the actual values.
+
+The formula for MAE is:
+
+MAE = (1/n) * Σ |y_i - ŷ_i|
+
+
+ Where:
+ 
+ n: The total number of data points.
+
+ y_i: The actual value.
+
+ ŷ_i: The predicted value.
+ 
+## Key Characteristics
+- **Range**: MAE is always non-negative (\( MAE \geq 0 \)). A value of 0 indicates perfect predictions.
+- **Units**: The error is expressed in the same units as the target variable.
+- **Sensitivity**: MAE treats all errors equally, without emphasizing large or small errors.
+
+## Advantages
+- Easy to understand and interpret.
+- Not overly sensitive to outliers compared to metrics like Mean Squared Error (MSE).
+
+## Limitations
+- MAE does not penalize large errors more heavily than small ones, which might be undesirable in some cases.
+- It may not capture the variability of errors as effectively as some other metrics.
+
+## Use Cases
+- Ideal for applications where interpretability of error magnitude is crucial.
+- Suitable when all prediction errors should be treated equally, regardless of size.
+
+- **(Mean Squared Error (MSE)**
+  # Mean Squared Error (MSE)
+
+## Definition
+The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models.
+
+The formula for MSE is:
+
+MSE = (1/n) * Σ (y_i - ŷ_i)^2
+
+Where:
+- **n**: The total number of data points.
+- **y_i**: The actual value.
+- **ŷ_i**: The predicted value.
+
+## Key Characteristics
+- **Range**: MSE ≥ 0, with 0 indicating perfect predictions.
+- **Penalization**: Larger errors are penalized more heavily because they are squared.
+- **Units**: The error is expressed in squared units of the target variable.
+
+## Advantages
+1. Sensitive to large errors, making it useful when avoiding significant deviations is crucial.
+2. Differentiable, making it ideal for optimization in machine learning algorithms.
+
+## Limitations
+1. Not robust to outliers, as large errors disproportionately affect the MSE value.
+2. Difficult to interpret due to its squared units.
+
+- **Root Mean Squared Error (RMSE)**
+- 
+# Root Mean Squared Error (RMSE)
+
+## Overview
+Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes.
+
+---
+
+## Formula
+
+RMSE = sqrt( (1/n) * Σ(yᵢ - ŷᵢ)² )
+
+Where:
+- yᵢ: Actual value
+- ŷᵢ: Predicted value
+- n: Total number of data points
+
+---
+
+## Key Characteristics
+- **Range:** RMSE ranges from 0 to infinity, where lower values indicate better model performance.
+- **Impact of Outliers:** RMSE is strongly influenced by outliers as it squares the errors before averaging them.
+- **Units:** RMSE has the same unit as the dependent variable, making it interpretable in the context of the data.
+
+---
+
+## Advantages
+1. Provides a direct interpretation of error magnitude.
+2. Useful for comparing different regression models.
+
+---
+
+## Limitations
+1. Strongly influenced by outliers due to squaring of errors.
+2. Does not provide information about the direction of errors (over or underestimation).
+
+---
+
+## Use Cases
+- Forecasting (e.g., weather, sales, stock prices)
+- Evaluating regression models in machine learning
+- Assessing predictive accuracy in time series analysis
+
+---
+
+## Example Calculation
+Consider a dataset with the following actual and predicted values:
+
+| Actual Value (yᵢ)       | Predicted Value (ŷᵢ)          |
+|--------------------------|-------------------------------|
+| 3.0                      | 2.8                           |
+| 4.5                      | 4.2                           |
+| 5.0                      | 5.5                           |
+| 6.0                      | 6.8                           |
+
+
+1. Calculate the squared differences:
+   \((3.0 - 2.8)^2 = 0.04\)
+   \((4.5 - 4.2)^2 = 0.09\)
+   \((5.0 - 5.5)^2 = 0.25\)
+   \((6.0 - 6.8)^2 = 0.64\)
+
+2. Compute the mean of squared differences:
+   \((0.04 + 0.09 + 0.25 + 0.64) / 4 = 0.255\)
+
+3. Take the square root:
+   \(\sqrt{0.255} \approx 0.505\)
+
+The RMSE is approximately 0.505.
+
+---
+
+## Conclusion
+RMSE is a powerful metric for evaluating regression models, offering a clear measure of prediction accuracy. By understanding its strengths and limitations, you can use RMSE effectively to assess and improve your models.
+
+**R-Squared**
+
+# R-Squared
+
+## Overview
+R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model.
+
+---
+
+## Definition
+R-Squared represents the proportion of the variance in the dependent variable that is predictable from the independent variables.
+
+
+### Formula
+R² = 1 - (SS_res / SS_tot)
+
+Where:
+- SS_res: Residual sum of squares (sum of squared differences between actual and predicted values)
+- SS_tot: Total sum of squares (sum of squared differences between actual values and the mean of the actual values)
+
+### Characteristics
+- **Range:** 0 to 1, where 1 indicates a perfect fit.
+- **Interpretation:** Higher values suggest a better model fit.
+
+---
+
+## Key Characteristics
+- **Explained Variance:** R-Squared shows the proportion of the dependent variable's variance explained by the model.
+- **Simplicity:** It is straightforward to calculate and interpret.
+
+---
+
+## Use Cases
+- Evaluating the performance of regression models.
+- Comparing multiple models to identify the one with the best fit.
+
+---
+
+## Example Calculations
+
+### Example 1: Simple Linear Regression
+Consider a regression model where:
+- Total Sum of Squares (SS_tot) = 200
+- Residual Sum of Squares (SS_res) = 50
+
+The R-Squared value is calculated as:
+R² = 1 - (SS_res / SS_tot)
+R² = 1 - (50 / 200) = 0.75
+
+This indicates that 75% of the variance in the dependent variable is explained by the independent variables.
+
+### Example 2: Multiple Linear Regression
+In a multiple regression model:
+- Total Sum of Squares (SS_tot) = 300
+- Residual Sum of Squares (SS_res) = 120
+
+The R-Squared value is calculated as:
+R² = 1 - (SS_res / SS_tot)
+R² = 1 - (120 / 300) = 0.6
+
+Here, 60% of the variance in the dependent variable is explained by the model. This result may suggest that additional variables or interactions could improve the model fit.
+
+---
+## Conclusion
+R-Squared is a fundamental metric for assessing the fit of regression models. By understanding its value and limitations, you can better evaluate model performance and make informed decisions in model selection.
+
 
 | Metric Name             | Best Use                                                                                      | Limitation                                                                                   | Scale                                                                                         |
 |-------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
