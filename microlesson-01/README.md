@@ -3,9 +3,6 @@
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
 
- 
-
-- **[Learning Objectives](#learning-objectives)**  
    
    **Table of Content**
 ## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)(10 Mins)  
