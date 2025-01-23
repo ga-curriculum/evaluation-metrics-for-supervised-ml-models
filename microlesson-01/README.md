@@ -2,9 +2,9 @@
   <span class="headline">[Evaluation Metrics for Supervised ML Models]</span>
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
-# Table of Content  
 
-## [Evaluation Metrics for Supervised ML Models](#evaluation-metrics-for-supervised-ml-models)  
+    [Table of Content](#table of content)
+
 - **[Learning Objectives](#learning-objectives)**  
 
 ## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)(10 Mins)  
