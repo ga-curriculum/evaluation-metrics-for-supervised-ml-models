@@ -7,7 +7,7 @@
 ## [Evaluation Metrics for Supervised ML Models](#evaluation-metrics-for-supervised-ml-models)  
 - **[Learning Objectives](#learning-objectives)**  
 
-## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)  
+## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)(10 Mins)  
 - **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
   - [1. Assess Performance](#1-assess-performance)  
   - [2. Generalization](#2-generalization)  
@@ -16,7 +16,7 @@
   - [5. Improve Decision-Making](#5-improve-decision-making)  
 - **[Discussion: Importance of Model Evaluation](#discussion-importance-of-model-evaluation)**  
 
-## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)  
+## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)(25 Mins)
 - **[A. Confusion Matrix](#a-confusion-matrix)**  
 - **[B. Accuracy Metric](#b-accuracy-metric)**  
   - [1. Definition and How It Works](#1-definition-and-how-it-works)  
@@ -31,7 +31,7 @@
   - [1. Definition and Use Cases](#1-definition-and-use-cases)  
   - [2. Key Points and Limitations](#2-key-points-and-limitations)  
 
-## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)  
+## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models) (25 Mins)
 - **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
 - **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
 - **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
@@ -39,11 +39,11 @@
   - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
   - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
 
-## [IV. Exercises and Discussions](#iv-exercises-and-discussions)  
+## [IV. Exercises and Discussions](#iv-exercises-and-discussions)( 10)
 - **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
 - **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
 
-## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways)  
+## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) (10)
 - **[A. Summary of Metrics](#a-summary-of-metrics)**  
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
@@ -76,12 +76,9 @@ By the end of this lesson, students will be able to:
 
 ## I. Introduction to Model Evaluation
 
----
-
 Model evaluation is the process of assessing how well a machine learning model performs on unseen data. It is a crucial step in machine learning that helps determine whether the model is suitable for deployment or requires further tuning.
 
 ---
-
 ### A. Purpose of Model Evaluation
 1. **Assess Performance:** Evaluate the accuracy and reliability of predictions.
 2. **Generalization:** Determine how well the model generalizes to new, unseen data.
@@ -89,7 +86,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
 5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
-### **Discussion: Importance of Model Evaluation**
+### **Discussion: Importance of Model Evaluation**(10 Mins)
 
   - Why is model evaluation critical in ensuring the success of machine learning projects?
   - How does evaluating a model's performance on unseen data help prevent issues such as overfitting and underfitting?
@@ -98,9 +95,9 @@ Model evaluation is the process of assessing how well a machine learning model p
 
 ---
 
-### B. Evaluation Metrics for Classification Models
+## II. Evaluation Metrics for Classification Models
 
-#### 1 Classification Metrics
+## B Classification Metrics
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
 
 **Accuracy Metric**
@@ -171,10 +168,11 @@ When accuracy is not suitable, consider the following metrics:
 2. It is best suited for balanced datasets and when all types of errors are equally important.
 3. It should be complemented with other metrics like precision, recall, or F1 score for imbalanced datasets or when error types matter.
 
-
-### **Precision, Recall, and F1 Score**
-
 ---
+
+C **Precision, Recall, and F1 Score**
+
+
 
 #### **1. Precision**
 
@@ -258,8 +256,8 @@ If Precision = 80% and Recall = 70%, then:
 - **Recall** ensures that all actual positives are captured.
 - **F1 Score** provides a balanced metric when Precision and Recall need to be optimized together.
 
-
-## ROC-AUC (Receiver Operating Characteristic - Area Under Curve)
+--
+## D ROC-AUC (Receiver Operating Characteristic - Area Under Curve)
 
 **Definition**:  
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
@@ -362,11 +360,11 @@ This table summarizes key classification metrics, their best use cases, limitati
 
 ---
 
-### 3. Evaluation Metrics for Regression Models
+### III. Evaluation Metrics for Regression Models
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
-- **Mean Absolute Error (MAE)**
-- # Mean Absolute Error (MAE)
+- **A Mean Absolute Error (MAE)**
+
 
 ## Definition
 The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the performance of regression models. It calculates the average absolute difference between the predicted values and the actual values.
@@ -401,8 +399,8 @@ MAE = (1/n) * Σ |y_i - ŷ_i|
 - Ideal for applications where interpretability of error magnitude is crucial.
 - Suitable when all prediction errors should be treated equally, regardless of size.
 
-- **(Mean Squared Error (MSE)**
-  # Mean Squared Error (MSE)
+- **B (Mean Squared Error (MSE)**
+
 
 ## Definition
 The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models.
@@ -429,9 +427,9 @@ Where:
 1. Not robust to outliers, as large errors disproportionately affect the MSE value.
 2. Difficult to interpret due to its squared units.
 
-- **Root Mean Squared Error (RMSE)**
-- 
-# Root Mean Squared Error (RMSE)
+- **C Root Mean Squared Error (RMSE)**
+  
+
 
 ## Overview
 Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes.
@@ -505,7 +503,7 @@ The RMSE is approximately 0.505.
 ## Conclusion
 RMSE is a powerful metric for evaluating regression models, offering a clear measure of prediction accuracy. By understanding its strengths and limitations, you can use RMSE effectively to assess and improve your models.
 
-**R-Squared**
+**D. R-Squared**
 
 # R-Squared
 
@@ -590,7 +588,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
   | Root Mean Squared Error (RMSE) | $4,472     |
   | R-Squared              | 0.85        |
 
-- **Discussion Questions:**
+- **IV Discussion Questions:**
   - What does the Mean Absolute Error (MAE) tell you about the average error magnitude, and why might this be important for your stakeholders?
   - The Mean Squared Error (MSE) is significantly larger than the MAE. What does this indicate about the presence of outliers in your data?
   - Why is the Root Mean Squared Error (RMSE) a useful metric in this scenario? How does its interpretation differ from MAE and MSE?
@@ -599,7 +597,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 
 - **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
 
-### **Summary and Key Takeaways**
+### ** V Summary and Key Takeaways**
 
 #### **Summary**
 - Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
