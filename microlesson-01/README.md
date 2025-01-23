@@ -57,19 +57,7 @@ By the end of this lesson, students will be able to:
 - Identify key metrics for evaluating both classification and regression tasks, such as accuracy, precision, recall, F1-score, mean squared error, and R-squared.  
 - Analyze machine learning tasks and datasets to determine the most appropriate evaluation metrics for the context.  
 - Interpret evaluation metrics to assess the performance of supervised machine learning models in real-world applications.  
-- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.  
-
----
-
-## Learning objective:
-
-By the end of this lesson, students will be able to:
-
-- Explain the importance of evaluating machine learning models, highlighting their role in improving predictive performance and decision-making.  
-- Identify key metrics for evaluating both classification and regression tasks, such as accuracy, precision, recall, F1-score, mean squared error, and R-squared.  
-- Analyze machine learning tasks and datasets to determine the most appropriate evaluation metrics for the context.  
-- Interpret evaluation metrics to assess the performance of supervised machine learning models in real-world applications.  
-- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.  
+- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.   
 
 ---
 
