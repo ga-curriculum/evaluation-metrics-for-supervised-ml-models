@@ -3,7 +3,7 @@
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
 
-    [Table of Content](#table of content)
+    [Table of Content](#table-of-content)
 
 - **[Learning Objectives](#learning-objectives)**  
 
