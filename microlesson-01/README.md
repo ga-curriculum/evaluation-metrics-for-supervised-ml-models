@@ -2,8 +2,54 @@
   <span class="headline">[Evaluation Metrics for Supervised ML Models]</span>
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
+# Table of Content  
 
-## Learning objective:
+## [Evaluation Metrics for Supervised ML Models](#evaluation-metrics-for-supervised-ml-models)  
+- **[Learning Objectives](#learning-objectives)**  
+
+## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)  
+- **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
+  - [1. Assess Performance](#1-assess-performance)  
+  - [2. Generalization](#2-generalization)  
+  - [3. Compare Models](#3-compare-models)  
+  - [4. Avoid Overfitting and Underfitting](#4-avoid-overfitting-and-underfitting)  
+  - [5. Improve Decision-Making](#5-improve-decision-making)  
+- **[Discussion: Importance of Model Evaluation](#discussion-importance-of-model-evaluation)**  
+
+## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)  
+- **[A. Confusion Matrix](#a-confusion-matrix)**  
+- **[B. Accuracy Metric](#b-accuracy-metric)**  
+  - [1. Definition and How It Works](#1-definition-and-how-it-works)  
+  - [2. Advantages and Limitations of Accuracy](#2-advantages-and-limitations-of-accuracy)  
+  - [3. Alternatives to Accuracy](#3-alternatives-to-accuracy)  
+- **[C. Precision, Recall, and F1 Score](#c-precision-recall-and-f1-score)**  
+  - [1. Precision](#1-precision)  
+  - [2. Recall (Sensitivity)](#2-recall-sensitivity)  
+  - [3. F1 Score](#3-f1-score)  
+  - [4. Comparison Table of Metrics](#4-comparison-table-of-metrics)  
+- **[D. ROC-AUC](#d-roc-auc)**  
+  - [1. Definition and Use Cases](#1-definition-and-use-cases)  
+  - [2. Key Points and Limitations](#2-key-points-and-limitations)  
+
+## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)  
+- **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
+- **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
+- **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
+- **[D. R-Squared](#d-r-squared)**  
+  - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
+  - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
+
+## [IV. Exercises and Discussions](#iv-exercises-and-discussions)  
+- **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
+- **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
+
+## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways)  
+- **[A. Summary of Metrics](#a-summary-of-metrics)**  
+  - [1. Classification Metrics](#1-classification-metrics)  
+  - [2. Regression Metrics](#2-regression-metrics)  
+- **[B. Key Takeaways](#b-key-takeaways)**  
+-
+-  ## Learning objective:
 
 By the end of this lesson, students will be able to:
 
