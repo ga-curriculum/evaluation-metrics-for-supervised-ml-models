@@ -572,7 +572,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
   | Root Mean Squared Error (RMSE) | $4,472     |
   | R-Squared              | 0.85        |
 
-- **IV Discussion Questions:**
+- **Discussion Questions:**
   - What does the Mean Absolute Error (MAE) tell you about the average error magnitude, and why might this be important for your stakeholders?
   - The Mean Squared Error (MSE) is significantly larger than the MAE. What does this indicate about the presence of outliers in your data?
   - Why is the Root Mean Squared Error (RMSE) a useful metric in this scenario? How does its interpretation differ from MAE and MSE?
@@ -581,7 +581,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 
 - **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
 
-### ** V Summary and Key Takeaways**
+### **Summary and Key Takeaways**
 
 #### **Summary**
 - Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
