@@ -70,7 +70,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
 5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
-### **Discussion: Importance of Model Evaluation**(10 Mins)
+### **Discussion: Importance of Model Evaluation**
 
   - Why is model evaluation critical in ensuring the success of machine learning projects?
   - How does evaluating a model's performance on unseen data help prevent issues such as overfitting and underfitting?
