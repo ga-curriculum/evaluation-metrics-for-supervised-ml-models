@@ -10,8 +10,7 @@
   - [1. Assess Performance](#1-assess-performance)  
   - [2. Generalization](#2-generalization)  
   - [3. Compare Models](#3-compare-models)  
-  - [4. Avoid Overfitting and Underfitting](#4-avoid-overfitting-and-underfitting)  
-  - [5. Improve Decision-Making](#5-improve-decision-making)  
+  - [4. Improve Decision-Making](#5-improve-decision-making)  
 - **[Discussion: Importance of Model Evaluation](#discussion-importance-of-model-evaluation)**  
 
 ## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
