@@ -37,11 +37,11 @@
   - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
   - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
 
-## [IV. Exercises and Discussions](#iv-exercises-and-discussions)( 10)
+## [IV. Exercises and Discussions](#iv-exercises-and-discussions) (10 mins)
 - **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
 - **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
 
-## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) (10)
+## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) (10 mins)
 - **[A. Summary of Metrics](#a-summary-of-metrics)**  
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
