@@ -5,7 +5,7 @@
 
    
    **Table of Content**
-## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)(10 Mins)  
+## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)
 - **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
   - [1. Assess Performance](#1-assess-performance)  
   - [2. Generalization](#2-generalization)  
@@ -14,7 +14,7 @@
   - [5. Improve Decision-Making](#5-improve-decision-making)  
 - **[Discussion: Importance of Model Evaluation](#discussion-importance-of-model-evaluation)**  
 
-## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)(25 Mins)
+## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
 - **[A. Confusion Matrix](#a-confusion-matrix)**  
 - **[B. Accuracy Metric](#b-accuracy-metric)**  
   - [1. Definition and How It Works](#1-definition-and-how-it-works)  
@@ -29,7 +29,7 @@
   - [1. Definition and Use Cases](#1-definition-and-use-cases)  
   - [2. Key Points and Limitations](#2-key-points-and-limitations)  
 
-## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models) (25 Mins)
+## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models) 
 - **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
 - **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
 - **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
@@ -37,11 +37,11 @@
   - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
   - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
 
-## [IV. Exercises and Discussions](#iv-exercises-and-discussions) (10 mins)
+## [IV. Exercises and Discussions](#iv-exercises-and-discussions) 
 - **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
 - **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
 
-## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) (10 mins)
+## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) 
 - **[A. Summary of Metrics](#a-summary-of-metrics)**  
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
@@ -58,7 +58,7 @@ By the end of this lesson, students will be able to:
 
 ---
 
-## I. Introduction to Model Evaluation
+## I. Introduction to Model Evaluation (10 Mins)  
 
 Model evaluation is the process of assessing how well a machine learning model performs on unseen data. It is a crucial step in machine learning that helps determine whether the model is suitable for deployment or requires further tuning.
 
@@ -79,7 +79,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 
 ---
 
-## II. Evaluation Metrics for Classification Models
+## II. Evaluation Metrics for Classification Models (25 Mins)
 
 ## B Classification Metrics
 Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
@@ -321,7 +321,7 @@ This table summarizes key classification metrics, their best use cases, limitati
 | **F1 Score**           | Imbalanced datasets, balancing precision and recall.           | May not distinguish well when precision or recall is highly imbalanced. | 0 to 1 (higher is better) |
 | **ROC-AUC**            | Comparing models across thresholds for balanced datasets.      | Can be misleading for imbalanced datasets.            | 0 to 1 (higher is better) |
 
-### **Exercise: Exploring Classification Metrics**
+### **: Exploring Classification Metrics**
 
 - **Scenario Description:** Imagine you are working on a binary classification model to predict whether a customer will churn (1) or not churn (0). Your team has just completed the model's training phase and generated the following metrics from the evaluation process:
 
@@ -340,11 +340,11 @@ This table summarizes key classification metrics, their best use cases, limitati
   - What does the ROC-AUC score indicate about the model's ability to distinguish between churn and non-churn customers across different thresholds?
   - Suggest ways to improve the precision of this model without significantly compromising recall.
 
-- **Objective:** Through this exercise, students will analyze the provided metrics, discuss their implications, and recommend strategies for optimizing model evaluation based on the business context.
+- **Objective:** Through this , students will analyze the provided metrics, discuss their implications, and recommend strategies for optimizing model evaluation based on the business context.
 
 ---
 
-### III. Evaluation Metrics for Regression Models
+### III. Evaluation Metrics for Regression Models (25 Mins)
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
 - **A Mean Absolute Error (MAE)**
@@ -561,7 +561,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 | Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
 
-### **Exercise: Interpreting Regression Metrics**
+### **: Interpreting Regression Metrics**
 
 - **Scenario Description:** Imagine you are building a regression model to predict house prices in a metropolitan area. After training the model, you obtain the following metrics:
 
@@ -581,7 +581,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 
 - **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
 
-### **Summary and Key Takeaways**
+## **V. Summary and Key Takeaways**
 
 #### **Summary**
 - Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
