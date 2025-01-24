@@ -67,8 +67,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 1. **Assess Performance:** Evaluate the accuracy and reliability of predictions.
 2. **Generalization:** Determine how well the model generalizes to new, unseen data.
 3. **Compare Models:** Compare different models to select the best-performing one.
-4. **Avoid [Overfitting/Underfitting](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Overfitting_and_Underfitting.md):** Ensure the model is neither too complex (overfitting) nor too simple (underfitting).
-5. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
+4. **Improve Decision-Making:** Provide insights into model behavior to aid decision-making in production.
 
 ### **Discussion: Importance of Model Evaluation**
 
@@ -82,8 +81,7 @@ Model evaluation is the process of assessing how well a machine learning model p
 ## II. Evaluation Metrics for Classification Models (25 Mins)
 
 ## B Classification Metrics
-Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.The classification Metrics can be understood with the understanding of [Confusion Matrix](https://git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/blob/main/microlesson-01/Confusion_Matrix_with_Examples.md).
-
+Binary classification is a type of classification task where the output is limited to two possible classes, often labeled as 0 and 1 or negative and positive. Evaluating the performance of binary classification models requires specific metrics to measure how well the model distinguishes between these two classes.
 **Accuracy Metric**
 
 **Definition**
