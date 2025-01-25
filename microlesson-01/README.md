@@ -354,8 +354,6 @@ This table summarizes key classification metrics, their best use cases, limitati
   - What does the ROC-AUC score indicate about the model's ability to distinguish between churn and non-churn customers across different thresholds?
   - Suggest ways to improve the precision of this model without significantly compromising recall.
 
-- **Objective:** Through this , students will analyze the provided metrics, discuss their implications, and recommend strategies for optimizing model evaluation based on the business context.
-
 ---
 
 ### III. Evaluation Metrics for Regression Models (35 Mins)
