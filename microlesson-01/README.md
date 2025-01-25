@@ -280,7 +280,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ---
 
-**D. ROC-AUC (Receiver Operating Characteristic - Area Under Curve)**
+## D. ROC-AUC (Receiver Operating Characteristic - Area Under Curve)
 
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
 
