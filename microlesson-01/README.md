@@ -377,28 +377,29 @@ MAE = (1/n) * Σ |y_i - ŷ_i|
 
  ŷ_i: The predicted value.
  
-## 2. Key Characteristics
+ **2. Key Characteristics**
 - **Range**: MAE is always non-negative (\( MAE \geq 0 \)). A value of 0 indicates perfect predictions.
 - **Units**: The error is expressed in the same units as the target variable.
 - **Sensitivity**: MAE treats all errors equally, without emphasizing large or small errors.
 
-## 3. Advantages
+**3. Advantages**
 - Easy to understand and interpret.
 - Not overly sensitive to outliers compared to metrics like Mean Squared Error (MSE).
 
-## 4. Limitations
+ **4. Limitations**
 - MAE does not penalize large errors more heavily than small ones, which might be undesirable in some cases.
 - It may not capture the variability of errors as effectively as some other metrics.
 
-## 5. Use Cases
+**5. Use Cases**
 - Ideal for applications where interpretability of error magnitude is crucial.
 - Suitable when all prediction errors should be treated equally, regardless of size.
 
 ---
+
 - **B. (Mean Squared Error (MSE)**
   
 
-## 1. Definition
+**1. Definition**
 The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models.
 
 The formula for MSE is:
@@ -410,27 +411,27 @@ Where:
 - **y_i**: The actual value.
 - **ŷ_i**: The predicted value.
 
-## 2. Key Characteristics
+**2. Key Characteristics**
 - **Range**: MSE ≥ 0, with 0 indicating perfect predictions.
 - **Penalization**: Larger errors are penalized more heavily because they are squared.
 - **Units**: The error is expressed in squared units of the target variable.
 
-## 3. Advantages
+**3. Advantages**
 1. Sensitive to large errors, making it useful when avoiding significant deviations is crucial.
 2. Differentiable, making it ideal for optimization in machine learning algorithms.
 
-## 4.  Limitations
+**4.  Limitations**
 1. Not robust to outliers, as large errors disproportionately affect the MSE value.
 2. Difficult to interpret due to its squared units.
 
 ---
+
 - **C Root Mean Squared Error (RMSE)**
 
 Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes.
 
 
-## 1.Formula
-
+**1.Formula**
 RMSE = sqrt( (1/n) * Σ(yᵢ - ŷᵢ)² )
 
 Where:
@@ -440,26 +441,26 @@ Where:
 
 
 
-## 2. Key Characteristics
+**2. Key Characteristics** 
 - **Range:** RMSE ranges from 0 to infinity, where lower values indicate better model performance.
 - **Impact of Outliers:** RMSE is strongly influenced by outliers as it squares the errors before averaging them.
 - **Units:** RMSE has the same unit as the dependent variable, making it interpretable in the context of the data.
 
 
 
-## 3.Advantages
+**3. Advantages**
 1. Provides a direct interpretation of error magnitude.
 2. Useful for comparing different regression models.
 
 
 
-## 4.Limitations
+**4. Limitations**
 1. Strongly influenced by outliers due to squaring of errors.
 2. Does not provide information about the direction of errors (over or underestimation).
 
 
 
-## Example Calculation
+- **Example Calculation**
 Consider a ShopSmart has a dataset with the following actual and predicted values:
 
 | Actual Value (yᵢ)       | Predicted Value (ŷᵢ)          |
@@ -486,41 +487,36 @@ The RMSE is approximately 0.505.
 
 ---
 
-**D. R-Squared**
-
----
-# R-Squared
+## **D. R-Squared**
 
  Overview
 R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model.
 
-## 1. Definition
+**1. Definition** 
 R-Squared represents the proportion of the variance in the dependent variable that is predictable from the independent variables.
 
 
-### 2. Formula
+**2. Formula**
 R² = 1 - (SS_res / SS_tot)
 
 Where:
 - SS_res: Residual sum of squares (sum of squared differences between actual and predicted values)
 - SS_tot: Total sum of squares (sum of squared differences between actual values and the mean of the actual values)
 
-### 3. Characteristics
+**3. Characteristics**
 - **Range:** 0 to 1, where 1 indicates a perfect fit.
 - **Interpretation:** Higher values suggest a better model fit.
 
 
-
-## 4.Key Characteristics
+**4.Key Characteristics**
 - **Explained Variance:** R-Squared shows the proportion of the dependent variable's variance explained by the model.
 - **Simplicity:** It is straightforward to calculate and interpret.
 
 
 
-## 5 Use Cases
+**5 Use Cases**
 - Evaluating the performance of regression models.
 - Comparing multiple models to identify the one with the best fit.
-
 
 ## Example Calculations
 
