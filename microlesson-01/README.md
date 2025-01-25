@@ -359,7 +359,7 @@ This table summarizes key classification metrics, their best use cases, limitati
 ### III. Evaluation Metrics for Regression Models (35 Mins)
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
-- **A. Mean Absolute Error (MAE)**
+ **A. Mean Absolute Error (MAE)**
 
  **1 Definition**
 The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the performance of regression models. It calculates the average absolute difference between the predicted values and the actual values.
