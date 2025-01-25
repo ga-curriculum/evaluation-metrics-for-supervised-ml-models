@@ -218,7 +218,7 @@ When accuracy is not suitable, consider the following metrics:
   
 Precision measures the proportion of correctly predicted positive observations out of all observations predicted as positive.
 
-**2. Formula**:  
+- **Formula**:  
 ```
 Precision = TP / (TP + FP)
 ```
@@ -227,10 +227,10 @@ Where:
 - **TP (True Positive):** Correctly predicted positive instances.
 - **FP (False Positive):** Instances incorrectly predicted as positive.
 
-**3. Use Case**:  
+- **Use Case**:  
 Precision is useful when the cost of false positives is high, such as in spam detection, where incorrectly marking legitimate emails as spam can be problematic.
 
-**4. Example**:  
+-- **Example**:  
 If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
 - **TP = 80**, **FP = 20**
 - Precision = 80 / (80 + 20) = 0.8 = 80%
