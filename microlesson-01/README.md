@@ -278,7 +278,7 @@ If Precision = 80% and Recall = 70%, then:
 - **Recall** ensures that all actual positives are captured.
 - **F1 Score** provides a balanced metric when Precision and Recall need to be optimized together.
 
---
+---
 
 **D. ROC-AUC (Receiver Operating Characteristic - Area Under Curve)**
 
