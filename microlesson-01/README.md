@@ -520,7 +520,7 @@ Where:
 
 #### Example Calculations
 
-### Example 1: Simple Linear Regression
+#### Example 1: Simple Linear Regression
 Consider a regression model where:
 - Total Sum of Squares (SS_tot) = 200
 - Residual Sum of Squares (SS_res) = 50
@@ -531,7 +531,7 @@ R² = 1 - (50 / 200) = 0.75
 
 This indicates that 75% of the variance in the dependent variable is explained by the independent variables.
 
-### Example 2: Multiple Linear Regression
+#### Example 2: Multiple Linear Regression
 In a multiple regression model:
 - Total Sum of Squares (SS_tot) = 300
 - Residual Sum of Squares (SS_res) = 120
