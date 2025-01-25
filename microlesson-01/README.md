@@ -120,19 +120,19 @@ The confusion matrix is a performance evaluation tool for classification models.
 
 ### 1 **Key Terms in the Confusion Matrix**
 
-1. **1.1. True Positive (TP)**:  
+   - **True Positive (TP)**:  
    - Instances where the model correctly predicts the positive class.  
    - Example: A spam email correctly classified as spam.
 
-2. **1.2 True Negative (TN)**:  
+   - **True Negative (TN)**:  
    - Instances where the model correctly predicts the negative class.  
    - Example: A legitimate email correctly classified as not spam.
 
-3. **1.3 False Positive (FP)**:  
+   - **False Positive (FP)**:  
    - Instances where the model incorrectly predicts the positive class.  
    - Example: A legitimate email incorrectly classified as spam (Type I error).
 
-4. **1.4 False Negative (FN)**:  
+   - **False Negative (FN)**:  
    - Instances where the model incorrectly predicts the negative class.  
    - Example: A spam email incorrectly classified as not spam (Type II error).
 
@@ -143,11 +143,12 @@ The confusion matrix is a performance evaluation tool for classification models.
 ---
 
 **1. Defination and How it Works**
+
 **Accuracy** is one of the simplest and most commonly used metrics for evaluating the performance of a classification model. It measures the proportion of correctly classified instances (both true positives and true negatives) out of the total number of predictions.
 
+---
 
-
-**1.1 Formula**
+**2. Formula**
 The formula for **Accuracy** is:
 
 Accuracy = (TP + TN) / (TP + TN + FP + FN)
@@ -159,12 +160,12 @@ Where:
 - **FN (False Negative):** Incorrectly predicted negative instances.
 
 
-**1.2. How It Works**
+ **3. How It Works**
 Accuracy is calculated as the ratio of correctly classified instances (TP + TN) to the total number of instances in the dataset. It provides a quick snapshot of how often the model is right.
 
 
 
-**1.3. Example**
+ **4. Example**
 Suppose ShopSmart is building a model to classify whether an email is **spam (positive)** or **not spam (negative)**. ShopSmart tests the model on a dataset of 100 emails, and the results are as follows:
 - **True Positives (TP):** 40 emails correctly classified as spam.
 - **True Negatives (TN):** 50 emails correctly classified as not spam.
@@ -174,27 +175,26 @@ Suppose ShopSmart is building a model to classify whether an email is **spam (po
 The accuracy is calculated as:
 Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 + 5) Accuracy = 90 / 100 = 0.9 = 90%
 
-**2. Advantages of Accuracy**
+ **5. Advantages of Accuracy**
 1. **Simplicity:** Easy to understand and compute.
 2. **General Applicability:** Works well for balanced datasets.
 3. **Single Metric Summary:** Provides an overall view of model performance.
 
 
-
-**2.1 Limitations of Accuracy**
+ **6 Limitations of Accuracy**
 1. **Not Suitable for Imbalanced Datasets:** Accuracy can be misleading when one class dominates the dataset.
    - Example: In a dataset with 95% negative instances, a model that always predicts "negative" would have 95% accuracy but is not useful.
 2. **Does Not Differentiate Between Types of Errors:** Treats false positives and false negatives equally, which might not align with real-world requirements.
 
 
 
-**2.2 When to Use Accuracy**
+**7. When to Use Accuracy**
 - **Balanced Datasets:** Accuracy works well when the dataset has an equal distribution of classes.
 - **When All Errors Are Equally Costly:** Accuracy is useful when false positives and false negatives have similar impacts.
 
 
 
-**3.Alternatives to Accuracy**
+**8. Alternatives to Accuracy**
 When accuracy is not suitable, consider the following metrics:
 - **Precision:** Focuses on minimizing false positives.
 - **Recall:** Focuses on minimizing false negatives.
@@ -202,24 +202,23 @@ When accuracy is not suitable, consider the following metrics:
 
 
 
-**Key Takeaways**
+**9. Key Takeaways**
 1. Accuracy is a straightforward metric to evaluate classification models.
 2. It is best suited for balanced datasets and when all types of errors are equally important.
 3. It should be complemented with other metrics like precision, recall, or F1 score for imbalanced datasets or when error types matter.
 
 ---
 
-C **Precision, Recall, and F1 Score**
+**C. Precision, Recall, and F1 Score**
 
 ---
 
 
 #### **1. Precision**
-
-**1.1 Definition**:  
+  
 Precision measures the proportion of correctly predicted positive observations out of all observations predicted as positive.
 
-**1.2 Formula**:  
+**2. Formula**:  
 ```
 Precision = TP / (TP + FP)
 ```
@@ -228,10 +227,10 @@ Where:
 - **TP (True Positive):** Correctly predicted positive instances.
 - **FP (False Positive):** Instances incorrectly predicted as positive.
 
-**1.3 Use Case**:  
+**3. Use Case**:  
 Precision is useful when the cost of false positives is high, such as in spam detection, where incorrectly marking legitimate emails as spam can be problematic.
 
-**1.4 Example**:  
+**4. Example**:  
 If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
 - **TP = 80**, **FP = 20**
 - Precision = 80 / (80 + 20) = 0.8 = 80%
@@ -240,10 +239,10 @@ If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
 
 #### **2. Recall (Sensitivity or True Positive Rate)**
 
-**2.1 Definition**:  
+**1 Definition**:  
 Recall measures the proportion of correctly predicted positive observations out of all actual positive observations.
 
-**2.2 Formula**:  
+**2 Formula**:  
 ```
 Recall = TP / (TP + FN)
 ```
@@ -252,10 +251,10 @@ Where:
 - **TP (True Positive):** Correctly predicted positive instances.
 - **FN (False Negative):** Instances incorrectly predicted as negative.
 
-**2.3 Use Case**:  
+**3 Use Case**:  
 Recall is critical when missing positive instances has severe consequences, such as in disease diagnosis, where failing to detect a condition can be life-threatening.
 
-**2.4 Example**:  
+**4 Example**:  
 If there are 100 spam emails and the model correctly identifies 80 of them, but misses 20:
 - **TP = 80**, **FN = 20**
 - Recall = 80 / (80 + 20) = 0.8 = 80%
@@ -264,18 +263,18 @@ If there are 100 spam emails and the model correctly identifies 80 of them, but 
 
 #### **3. F1 Score**
 
-**3.1 Definition**:  
+**1. Definition**:  
 The F1 Score is the harmonic mean of Precision and Recall. It balances the trade-off between Precision and Recall, especially useful when the dataset is imbalanced.
 
-**3.2 Formula**:  
+**2. Formula**:  
 ```
 F1 Score = 2 * (Precision * Recall) / (Precision + Recall)
 ```
 
-**3.3 Use Case**:  
+**3. Use Case**:  
 The F1 Score is ideal when both false positives and false negatives are equally costly, such as in fraud detection.
 
-**3.4 Example**:  
+**4. Example**:  
 If Precision = 80% and Recall = 70%, then:
 - F1 Score = 2 * (0.8 * 0.7) / (0.8 + 0.7) = 0.746 = 74.6%
 
