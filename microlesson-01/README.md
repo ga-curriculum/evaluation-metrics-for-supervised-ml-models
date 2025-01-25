@@ -62,28 +62,28 @@ Model evaluation is the process of assessing how well a machine learning model p
 ### **A. Purpose of Model Evaluation**
 
 
-##### **1. Assess Performance**  
+#### **1. Assess Performance**  
 The primary purpose of model evaluation is to measure the model's performance using relevant metrics. For classification, metrics like accuracy, precision, and recall are used, while regression models often use mean squared error (MSE) or mean absolute error (MAE). Performance evaluation helps determine whether the model meets the task's requirements.
 
 **ShopSmart Example:**  
 ShopSmart evaluates the *Personalized Recommendations* feature by tracking metrics like click-through rate (CTR). For instance, if users viewing "Winter Jackets" are clicking on 35% of recommendations for related products like "Woolen Scarves," the system’s recommendation model is deemed successful.
 
 
-##### **2. Generalization**  
+#### **2. Generalization**  
 Generalization measures how well a model performs on unseen or new data. A model should not only perform well on the training data but also generalize effectively to diverse datasets. Techniques such as cross-validation or testing on holdout data are used to evaluate generalization.
 
 **ShopSmart Example:**  
 The *Price Alerts* feature is tested on various product categories to ensure it works for diverse user needs. For example, if a user tracking smartphones gets an alert for a price drop, and another user tracking groceries receives similar timely notifications, it confirms the system generalizes well across product types.
 
 
-##### **3. Compare Models**  
+#### **3. Compare Models**  
 Model evaluation helps compare multiple algorithms or versions to identify the best-performing one. Using consistent metrics, such as F1-score or RMSE, ensures a fair comparison, enabling the selection of the most effective model for deployment.
 
 **ShopSmart Example:**  
 ShopSmart tests two algorithms for *Spending Insights*: one using historical spending trends and another employing real-time budgeting. If the second model helps users reduce overspending by 20% compared to the first, it is chosen for deployment as it better addresses user needs.
 
 
-##### **4. Improve Decision-Making**  
+#### **4. Improve Decision-Making**  
 The ultimate goal of model evaluation is to improve decision-making by ensuring the model is reliable and produces actionable results. A well-evaluated model enables businesses or users to make data-driven decisions with confidence.
 
 **ShopSmart Example:**  
