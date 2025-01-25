@@ -5,14 +5,14 @@
 
    
    **Table of Content**
-## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)(5 Mins)
+## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)
 - **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
   - [1. Assess Performance](#1-assess-performance)  
   - [2. Generalization](#2-generalization)  
   - [3. Compare Models](#3-compare-models)  
   - [4. Improve Decision-Making](#5-improve-decision-making)
   - [5.Discusion:Importance of Model Evalution]
-## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)(30 Mins)
+## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
 - **[A. Confusion Matrix](#a-confusion-matrix)**  
 - **[B. Accuracy Metric](#b-accuracy-metric)**  
   - [1. Definition and How It Works](#1-definition-and-how-it-works)  
@@ -26,17 +26,17 @@
 - **[D. ROC-AUC](#d-roc-auc)**  
   - [1. Definition and Use Cases](#1-definition-and-use-cases)  
   - [2. Key Points and Limitations](#2-key-points-and-limitations)  
-## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models) (20 Mins)
+## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)
 - **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
 - **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
 - **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
 - **[D. R-Squared](#d-r-squared)**  
   - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
   - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
-## [IV. Exercises and Discussions](#iv-exercises-and-discussions) (10 Mins)
+## [IV. Exercises and Discussions](#iv-exercises-and-discussions) 
 - **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
 - **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
-## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) (20 Mins)
+## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) 
 - **[A. Summary of Metrics](#a-summary-of-metrics)**  
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
@@ -95,7 +95,7 @@ ShopSmart's improper model evaluation caused misaligned customer segmentation, l
 
 ---
 
-## II. Evaluation Metrics for Classification Models (25 Mins)
+## II. Evaluation Metrics for Classification Models (35 Mins)
 
 
 ## A.**Confusion Matrix**
@@ -358,7 +358,7 @@ This table summarizes key classification metrics, their best use cases, limitati
 
 ---
 
-### III. Evaluation Metrics for Regression Models (25 Mins)
+### III. Evaluation Metrics for Regression Models (35 Mins)
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
 - **A. Mean Absolute Error (MAE)**
@@ -560,7 +560,7 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 | Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
 
-## IV.  Exercises and Discussions 
+## IV.  Exercises and Discussions (10 Mins)
 
 - **Classification Metrics Exercise**
 
@@ -637,7 +637,7 @@ ShopSmart evaluates the fit of its seasonal sales prediction model using R-Squar
 
 By selecting metrics like MAE, MSE, RMSE, or R-Squared based on specific goals, ShopSmart ensures its models are optimized for tasks like sales forecasting, inventory planning, and customer behavior analysis.
 
-## **V. Summary and Key Takeaways**
+## **V. Summary and Key Takeaways**(5 Mins)
 
 #### **Summary**
 - Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
