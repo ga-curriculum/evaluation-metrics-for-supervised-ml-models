@@ -5,14 +5,14 @@
 
    
    **Table of Content**
-## [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)
+### [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)
 - **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
   - [1. Assess Performance](#1-assess-performance)  
   - [2. Generalization](#2-generalization)  
   - [3. Compare Models](#3-compare-models)  
-  - [4. Improve Decision-Making](#5-improve-decision-making)
-  - [5.Discusion:Importance of Model Evalution]
-## [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
+  - [4. Improve Decision-Making](#4-improve-decision-making)
+  - [5.Discusion:Importance of Model Evalution](#5-Discussion-Importance-of-Model-Evalution)
+### [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
 - **[A. Confusion Matrix](#a-confusion-matrix)**  
 - **[B. Accuracy Metric](#b-accuracy-metric)**  
   - [1. Definition and How It Works](#1-definition-and-how-it-works)  
@@ -26,17 +26,17 @@
 - **[D. ROC-AUC](#d-roc-auc)**  
   - [1. Definition and Use Cases](#1-definition-and-use-cases)  
   - [2. Key Points and Limitations](#2-key-points-and-limitations)  
-## [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)
+### [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)
 - **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
 - **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
 - **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
 - **[D. R-Squared](#d-r-squared)**  
   - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
   - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
-## [IV. Exercises and Discussions](#iv-exercises-and-discussions) 
+### [IV. Exercises and Discussions](#iv-exercises-and-discussions) 
 - **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
 - **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
-## [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) 
+### [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) 
 - **[A. Summary of Metrics](#a-summary-of-metrics)**  
   - [1. Classification Metrics](#1-classification-metrics)  
   - [2. Regression Metrics](#2-regression-metrics)  
