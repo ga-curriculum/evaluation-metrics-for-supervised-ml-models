@@ -6,52 +6,55 @@
    
   ### Table of Contents
 
-### [I. Introduction to Machine Learning Workflow](#i-introduction-to-machine-learning-workflow)  
-- **[A. Importance of the ML Workflow](#a-importance-of-the-ml-workflow)**  
-- **[B. Discussion: Understanding the Importance of the ML Workflow](#b-discussion-understanding-the-importance-of-the-ml-workflow)**  
-### [II. Key Steps in the Machine Learning Workflow](#ii-key-steps-in-the-machine-learning-workflow)  
-- **[A. Problem Definition](#a-problem-definition)**  
-  - [1. Key Elements of Problem Definition](#1-key-elements-of-problem-definition)  
-  - [2. Questions to Ask During Problem Definition](#2-questions-to-ask-during-problem-definition)  
-  - [3. Example: Customer Churn Prediction](#3-example-customer-churn-prediction)  
-  - [4. Importance of Proper Problem Definition](#4-importance-of-proper-problem-definition)  
-### [III. Data Collection](#iii-data-collection)  
-- **[A. Steps in Data Collection](#a-steps-in-data-collection)**  
-- **[B. Challenges in Data Collection](#b-challenges-in-data-collection)**  
-- **[C. Best Practices for Data Collection](#c-best-practices-for-data-collection)**  
-- **[D. Activity: Evaluating and Improving Data Collection](#d-activity-evaluating-and-improving-data-collection)**  
-- **[E. Discussion](#e-discussion)**  
-### [IV. Data Preprocessing](#iv-data-preprocessing)  
-- **[A. Key Steps in Data Preprocessing](#a-key-steps-in-data-preprocessing)**  
-- **[B. Challenges in Data Preprocessing](#b-challenges-in-data-preprocessing)**  
-- **[C. Best Practices for Data Preprocessing](#c-best-practices-for-data-preprocessing)**  
-### [V. Exploratory Data Analysis (EDA)](#v-exploratory-data-analysis-eda)  
-- **[A. Goals of EDA](#a-goals-of-eda)**  
-- **[B. Key Steps in Exploratory Data Analysis](#b-key-steps-in-exploratory-data-analysis)**  
-  - [1. Univariate Analysis](#1-univariate-analysis)  
-  - [2. Bivariate Analysis](#2-bivariate-analysis)  
-  - [3. Multivariate Analysis](#3-multivariate-analysis)  
-- **[C. Common Techniques in EDA](#c-common-techniques-in-eda)**  
-- **[D. Feature Engineering](#d-feature-engineering)**  
-- **[E. Activity: Applying Exploratory Data Analysis](#e-activity-applying-exploratory-data-analysis)**  
-### [VI. Bias, Variance, and Bias-Variance Tradeoff](#vi-bias-variance-and-bias-variance-tradeoff)  
-- **[A. Understanding Bias and Variance](#a-understanding-bias-and-variance)**  
-- **[B. Detecting Bias-Variance Issues](#b-detecting-bias-variance-issues)**  
-- **[C. Addressing the Tradeoff](#c-addressing-the-tradeoff)**  
-### [VII. Train-Test Splitting](#vii-train-test-splitting)  
-- **[A. Key Concepts](#a-key-concepts)**  
-- **[B. Best Practices](#b-best-practices)**  
-### [VIII. Cross Validation](#viii-cross-validation)  
-- **[A. Step-by-Step Process](#a-step-by-step-process)**  
-- **[B. Example Illustration](#b-example-illustration)**  
-- **[C. Key Considerations](#c-key-considerations)**  
-- **[D. Advantages of Cross-Validation](#d-advantages-of-cross-validation)**  
-### [IX. Breaking Down a Problem to Identify Challenges](#ix-breaking-down-a-problem-to-identify-challenges)  
-- **[A. Addressing Key Machine Learning Challenges](#a-addressing-key-machine-learning-challenges)**  
-- **[B. Examples of Challenges in ML Projects](#b-examples-of-challenges-in-ml-projects)**  
-- **[C. Discussion: Ways to Address Challenges in Accuracy, Latency, and Cost](#c-discussion-ways-to-address-challenges-in-accuracy-latency-and-cost)**  
-- **[D. Activity: Proposing Solutions for Real-World ML Challenges](#d-activity-proposing-solutions-for-real-world-ml-challenges)**  
-- **[E. Conclusion](#e-conclusion)**  
+### Table of Contents
+
+### [Learning Objectives](#learning-objectives)
+
+### [I.Introduction to Machine Learning Workflow](#iintroduction-to-machine-learning-workflow)  
+- **[A.Importance of the ML Workflow](#aimportance-of-the-ml-workflow)**  
+- **[B.Discussion: Understanding the Importance of the ML Workflow](#bdiscussion-understanding-the-importance-of-the-ml-workflow)**  
+### [II.Key Steps in the Machine Learning Workflow](#iikey-steps-in-the-machine-learning-workflow)  
+- **[A.Problem Definition](#aproblem-definition)**  
+  - [1.Key Elements of Problem Definition](#1key-elements-of-problem-definition)  
+  - [2.Questions to Ask During Problem Definition](#2questions-to-ask-during-problem-definition)  
+  - [3.Example: Customer Churn Prediction](#3example-customer-churn-prediction)  
+  - [4.Importance of Proper Problem Definition](#4importance-of-proper-problem-definition)  
+### [III.Data Collection](#iiidata-collection)  
+- **[A.Steps in Data Collection](#asteps-in-data-collection)**  
+- **[B.Challenges in Data Collection](#bchallenges-in-data-collection)**  
+- **[C.Best Practices for Data Collection](#cbest-practices-for-data-collection)**  
+- **[D.Activity: Evaluating and Improving Data Collection](#dactivity-evaluating-and-improving-data-collection)**  
+- **[E.Discussion](#ediscussion)**  
+### [IV.Data Preprocessing](#ivdata-preprocessing)  
+- **[A.Key Steps in Data Preprocessing](#akey-steps-in-data-preprocessing)**  
+- **[B.Challenges in Data Preprocessing](#bchallenges-in-data-preprocessing)**  
+- **[C.Best Practices for Data Preprocessing](#cbest-practices-for-data-preprocessing)**  
+### [V.Exploratory Data Analysis (EDA)](#vexploratory-data-analysis-eda)  
+- **[A.Goals of EDA](#agoals-of-eda)**  
+- **[B.Key Steps in Exploratory Data Analysis](#bkey-steps-in-exploratory-data-analysis)**  
+  - [1.Univariate Analysis](#1univariate-analysis)  
+  - [2.Bivariate Analysis](#2bivariate-analysis)  
+  - [3.Multivariate Analysis](#3multivariate-analysis)  
+- **[C.Common Techniques in EDA](#ccommon-techniques-in-eda)**  
+- **[D.Feature Engineering](#dfeature-engineering)**  
+- **[E.Activity: Applying Exploratory Data Analysis](#eactivity-applying-exploratory-data-analysis)**  
+### [VI.Bias, Variance, and Bias-Variance Tradeoff](#vibias-variance-and-bias-variance-tradeoff)  
+- **[A.Understanding Bias and Variance](#aunderstanding-bias-and-variance)**  
+- **[B.Detecting Bias-Variance Issues](#bdetecting-bias-variance-issues)**  
+- **[C.Addressing the Tradeoff](#caddressing-the-tradeoff)**  
+### [VII.Train-Test Splitting](#viitrain-test-splitting)  
+- **[A.Key Concepts](#akey-concepts)**  
+- **[B.Best Practices](#bbest-practices)**  
+### [VIII.Cross Validation](#viiicross-validation)  
+- **[A.Step-by-Step Process](#astep-by-step-process)**  
+- **[B.Example Illustration](#bexample-illustration)**  
+- **[C.Key Considerations](#ckey-considerations)**  
+- **[D.Advantages of Cross-Validation](#dadvantages-of-cross-validation)**  
+### [IX.Breaking Down a Problem to Identify Challenges](#ixbreaking-down-a-problem-to-identify-challenges)  - **[A.Addressing Key Machine Learning Challenges](#aaddressing-key-machine-learning-challenges)**  
+- **[B.Examples of Challenges in ML Projects](#bexamples-of-challenges-in-ml-projects)**  
+- **[C.Discussion: Ways to Address Challenges in Accuracy, Latency, and Cost](#cdiscussion-ways-to-address-challenges-in-accuracy-latency-and-cost)**  
+- **[D.Activity: Proposing Solutions for Real-World ML Challenges](#dactivity-proposing-solutions-for-real-world-ml-challenges)**  
+- **[E.Conclusion](#econclusion)**  
 
 
 ## Learning Objectives  
