@@ -61,7 +61,6 @@ Model evaluation is the process of assessing how well a machine learning model p
 
 ### **A. Purpose of Model Evaluation**
 
----
 
 ##### **1. Assess Performance**  
 The primary purpose of model evaluation is to measure the model's performance using relevant metrics. For classification, metrics like accuracy, precision, and recall are used, while regression models often use mean squared error (MSE) or mean absolute error (MAE). Performance evaluation helps determine whether the model meets the task's requirements.
@@ -69,7 +68,6 @@ The primary purpose of model evaluation is to measure the model's performance us
 **ShopSmart Example:**  
 ShopSmart evaluates the *Personalized Recommendations* feature by tracking metrics like click-through rate (CTR). For instance, if users viewing "Winter Jackets" are clicking on 35% of recommendations for related products like "Woolen Scarves," the system’s recommendation model is deemed successful.
 
----
 
 ##### **2. Generalization**  
 Generalization measures how well a model performs on unseen or new data. A model should not only perform well on the training data but also generalize effectively to diverse datasets. Techniques such as cross-validation or testing on holdout data are used to evaluate generalization.
@@ -77,7 +75,6 @@ Generalization measures how well a model performs on unseen or new data. A model
 **ShopSmart Example:**  
 The *Price Alerts* feature is tested on various product categories to ensure it works for diverse user needs. For example, if a user tracking smartphones gets an alert for a price drop, and another user tracking groceries receives similar timely notifications, it confirms the system generalizes well across product types.
 
----
 
 ##### **3. Compare Models**  
 Model evaluation helps compare multiple algorithms or versions to identify the best-performing one. Using consistent metrics, such as F1-score or RMSE, ensures a fair comparison, enabling the selection of the most effective model for deployment.
@@ -85,7 +82,6 @@ Model evaluation helps compare multiple algorithms or versions to identify the b
 **ShopSmart Example:**  
 ShopSmart tests two algorithms for *Spending Insights*: one using historical spending trends and another employing real-time budgeting. If the second model helps users reduce overspending by 20% compared to the first, it is chosen for deployment as it better addresses user needs.
 
----
 
 ##### **4. Improve Decision-Making**  
 The ultimate goal of model evaluation is to improve decision-making by ensuring the model is reliable and produces actionable results. A well-evaluated model enables businesses or users to make data-driven decisions with confidence.
@@ -93,16 +89,14 @@ The ultimate goal of model evaluation is to improve decision-making by ensuring 
 **ShopSmart Example:**  
 The *Spending Insights* feature helps users make better decisions by providing actionable insights. For instance, if a user’s monthly report highlights overspending on luxury items and suggests reducing purchases in that category, the model supports smarter budgeting and financial planning.
 
----
 
 #### **5. Discussion:Importance of Model Evalution**
 ShopSmart's improper model evaluation caused misaligned customer segmentation, leading to irrelevant offers, a flawed fraud detection model missing fraudulent transactions, and a poorly-performing recommendation system. Customers faced dissatisfaction and distrust, while the business suffered financial losses and reputational damage. Robust metrics like Silhouette Score and AUC-ROC could have prevented these issues.
 
+---
 
 ## II. Evaluation Metrics for Classification Models (25 Mins)
 
-
----
 
 ## A.**Confusion Matrix**
 
@@ -115,7 +109,6 @@ The confusion matrix is a performance evaluation tool for classification models.
 | **Actual Positive**  | True Positive (TP)     | False Negative (FN)     |
 | **Actual Negative**  | False Positive (FP)    | True Negative (TN)      |
 
----
 
 
 ### 1 **Key Terms in the Confusion Matrix**
@@ -136,17 +129,15 @@ The confusion matrix is a performance evaluation tool for classification models.
    - Instances where the model incorrectly predicts the negative class.  
    - Example: A spam email incorrectly classified as not spam (Type II error).
 
+
 ---
 
 **B Accuracy Metric**
 
----
-
-**1. Defination and How it Works**
+**1. How it Works**
 
 **Accuracy** is one of the simplest and most commonly used metrics for evaluating the performance of a classification model. It measures the proportion of correctly classified instances (both true positives and true negatives) out of the total number of predictions.
 
----
 
 **2. Formula**
 The formula for **Accuracy** is:
@@ -159,10 +150,8 @@ Where:
 - **FP (False Positive):** Incorrectly predicted positive instances.
 - **FN (False Negative):** Incorrectly predicted negative instances.
 
-
  **3. How It Works**
 Accuracy is calculated as the ratio of correctly classified instances (TP + TN) to the total number of instances in the dataset. It provides a quick snapshot of how often the model is right.
-
 
 
  **4. Example**
@@ -187,11 +176,9 @@ Accuracy = (TP + TN) / (TP + TN + FP + FN) Accuracy = (40 + 50) / (40 + 50 + 5 +
 2. **Does Not Differentiate Between Types of Errors:** Treats false positives and false negatives equally, which might not align with real-world requirements.
 
 
-
 **7. When to Use Accuracy**
 - **Balanced Datasets:** Accuracy works well when the dataset has an equal distribution of classes.
 - **When All Errors Are Equally Costly:** Accuracy is useful when false positives and false negatives have similar impacts.
-
 
 
 **8. Alternatives to Accuracy**
@@ -199,7 +186,6 @@ When accuracy is not suitable, consider the following metrics:
 - **Precision:** Focuses on minimizing false positives.
 - **Recall:** Focuses on minimizing false negatives.
 - **F1 Score:** Balances precision and recall, especially useful for imbalanced datasets.
-
 
 
 **9. Key Takeaways**
@@ -210,8 +196,6 @@ When accuracy is not suitable, consider the following metrics:
 ---
 
 **C. Precision, Recall, and F1 Score**
-
----
 
 
 #### **1. Precision**
@@ -230,7 +214,7 @@ Where:
 - **Use Case**:  
 Precision is useful when the cost of false positives is high, such as in spam detection, where incorrectly marking legitimate emails as spam can be problematic.
 
--- **Example**:  
+-**Example**:  
 If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
 - **TP = 80**, **FP = 20**
 - Precision = 80 / (80 + 20) = 0.8 = 80%
@@ -298,11 +282,7 @@ If Precision = 80% and Recall = 70%, then:
 
 **D. ROC-AUC (Receiver Operating Characteristic - Area Under Curve)**
 
----
-
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
-
----
 
 ### 1 Formula:
 
@@ -355,7 +335,7 @@ This table summarizes key classification metrics, their best use cases, limitati
 | **F1 Score**           | Imbalanced datasets, balancing precision and recall.           | May not distinguish well when precision or recall is highly imbalanced. | 0 to 1 (higher is better) |
 | **ROC-AUC**            | Comparing models across thresholds for balanced datasets.      | Can be misleading for imbalanced datasets.            | 0 to 1 (higher is better) |
 
-### **: Exploring Classification Metrics**
+- **Exploring Classification Metrics**
 
 - **Scenario Description:** Imagine you are working on a binary classification model to predict whether a customer will churn (1) or not churn (0). Your team has just completed the model's training phase and generated the following metrics from the evaluation process:
 
@@ -381,12 +361,9 @@ This table summarizes key classification metrics, their best use cases, limitati
 ### III. Evaluation Metrics for Regression Models (25 Mins)
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
----
-
 - **A. Mean Absolute Error (MAE)**
----
 
-## 1.Definition
+ **1 Definition**
 The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the performance of regression models. It calculates the average absolute difference between the predicted values and the actual values.
 
 The formula for MAE is:
@@ -421,7 +398,7 @@ MAE = (1/n) * Σ |y_i - ŷ_i|
 
 ---
 - **B. (Mean Squared Error (MSE)**
----
+  
 
 ## 1. Definition
 The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models.
@@ -450,7 +427,7 @@ Where:
 
 ---
 - **C Root Mean Squared Error (RMSE)**
----  
+
 Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes.
 
 
@@ -519,8 +496,6 @@ The RMSE is approximately 0.505.
  Overview
 R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model.
 
----
-
 ## 1. Definition
 R-Squared represents the proportion of the variance in the dependent variable that is predictable from the independent variables.
 
@@ -585,7 +560,47 @@ R-Squared is a fundamental metric for assessing the fit of regression models. By
 | Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
 
-### **: Interpreting Regression Metrics**
+## IV.  Exercises and Discussions 
+
+- **Classification Metrics Exercise**
+
+## **Dataset**
+
+Below is a dataset containing **predicted labels**, **actual labels**, and **probabilities** for a binary classification task.
+
+| **Sample ID** | **Predicted Label** | **Actual Label** | **Probability (Positive Class)** |
+|---------------|----------------------|------------------|-----------------------------------|
+| 1             | 1                   | 1                | 0.85                              |
+| 2             | 0                   | 0                | 0.20                              |
+| 3             | 1                   | 1                | 0.78                              |
+| 4             | 1                   | 0                | 0.65                              |
+| 5             | 0                   | 0                | 0.10                              |
+| 6             | 1                   | 1                | 0.92                              |
+| 7             | 0                   | 1                | 0.30                              |
+| 8             | 0                   | 0                | 0.15                              |
+| 9             | 1                   | 1                | 0.88                              |
+| 10            | 0                   | 0                | 0.05                              |
+
+---
+
+## **Questions**
+
+### **1. Confusion Matrix**
+- Construct a confusion matrix using the predicted and actual labels and calculate Precission , RecalL and F-1 Score
+- Identify the following:
+  - True Positives (TP)
+  - True Negatives (TN)
+  - False Positives (FP)
+  - False Negatives (FN)
+
+---
+
+## **Expected Learning Outcomes**
+- Understand and calculate classification metrics (Accuracy, Precision, Recall, F1-Score).
+
+---
+
+### **B : Interpreting Regression Metrics**
 
 - **Scenario Description:** Imagine you are building a regression model to predict house prices in a metropolitan area. After training the model, you obtain the following metrics:
 
