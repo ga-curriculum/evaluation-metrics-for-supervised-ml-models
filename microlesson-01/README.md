@@ -487,7 +487,7 @@ The RMSE is approximately 0.505.
 
 ---
 
-## **D. R-Squared**
+#### **D. R-Squared**
 
  Overview
 R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model.
@@ -518,7 +518,7 @@ Where:
 - Evaluating the performance of regression models.
 - Comparing multiple models to identify the one with the best fit.
 
-## Example Calculations
+#### Example Calculations
 
 ### Example 1: Simple Linear Regression
 Consider a regression model where:
@@ -543,8 +543,6 @@ R² = 1 - (120 / 300) = 0.6
 Here, 60% of the variance in the dependent variable is explained by the model. This result may suggest that additional variables or interactions could improve the model fit.
 
 ---
-## Conclusion
-R-Squared is a fundamental metric for assessing the fit of regression models. By understanding its value and limitations, you can better evaluate model performance and make informed decisions in model selection.
 
 
 | Metric Name             | Best Use                                                                                      | Limitation                                                                                   | Scale                                                                                         |
