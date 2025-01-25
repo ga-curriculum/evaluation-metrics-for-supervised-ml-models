@@ -284,7 +284,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
 
-### 1 Formula:
+#### 1 Formula:
 
 The formulas for **True Positive Rate (TPR)** and **False Positive Rate (FPR)** are:
 
@@ -300,31 +300,31 @@ Where:
 
 
 
-### 2 Best Use:
+#### 2 Best Use:
 - Comparing classification models across different thresholds.
 - Suitable for balanced datasets.
 
 
 
-### 3 Limitations:
+#### 3 Limitations:
 - May provide misleading results for highly imbalanced datasets.
 - Does not capture precision explicitly.
 
 
 
-### 4 Scale:
+#### 4 Scale:
 - **Range**: 0 to 1 (Higher is better)
   - AUC = 1: Perfect classifier.
   - AUC = 0.5: No discriminative power (random guessing).
 
 
-### 5 Key Points:
+#### 5 Key Points:
 - **High AUC** indicates better model performance in distinguishing between classes.
 - **Low AUC** suggests that the model may not perform well.
 - Useful for assessing binary classification models.
 
 
-### 6 Limitations:
+#### 6 Limitations:
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
 
 | **Metric**             | **Best Use**                                                    | **Limitation**                                          | **Scale**                 |
