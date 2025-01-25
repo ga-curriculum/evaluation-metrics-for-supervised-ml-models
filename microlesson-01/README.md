@@ -263,7 +263,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ---
 
-## **4. Comparison Table**
+#### **4. Comparison Table**
 
 | Metric      | Focus                                  | Formula                     | Best Use Case                          |
 |-------------|----------------------------------------|-----------------------------|----------------------------------------|
