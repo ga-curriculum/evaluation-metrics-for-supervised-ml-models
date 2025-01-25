@@ -239,10 +239,9 @@ If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
 
 #### **2. Recall (Sensitivity or True Positive Rate)**
 
-**1 Definition**:  
 Recall measures the proportion of correctly predicted positive observations out of all actual positive observations.
 
-**2 Formula**:  
+- **Formula**:  
 ```
 Recall = TP / (TP + FN)
 ```
@@ -251,10 +250,10 @@ Where:
 - **TP (True Positive):** Correctly predicted positive instances.
 - **FN (False Negative):** Instances incorrectly predicted as negative.
 
-**3 Use Case**:  
+- **Use Case**:  
 Recall is critical when missing positive instances has severe consequences, such as in disease diagnosis, where failing to detect a condition can be life-threatening.
 
-**4 Example**:  
+- **Example**:  
 If there are 100 spam emails and the model correctly identifies 80 of them, but misses 20:
 - **TP = 80**, **FN = 20**
 - Recall = 80 / (80 + 20) = 0.8 = 80%
@@ -263,24 +262,24 @@ If there are 100 spam emails and the model correctly identifies 80 of them, but 
 
 #### **3. F1 Score**
 
-**1. Definition**:  
+**Definition**:  
 The F1 Score is the harmonic mean of Precision and Recall. It balances the trade-off between Precision and Recall, especially useful when the dataset is imbalanced.
 
-**2. Formula**:  
+- **Formula**:  
 ```
 F1 Score = 2 * (Precision * Recall) / (Precision + Recall)
 ```
 
-**3. Use Case**:  
+- **Use Case**:  
 The F1 Score is ideal when both false positives and false negatives are equally costly, such as in fraud detection.
 
-**4. Example**:  
+- **Example**:  
 If Precision = 80% and Recall = 70%, then:
 - F1 Score = 2 * (0.8 * 0.7) / (0.8 + 0.7) = 0.746 = 74.6%
 
 ---
 
-### **4. Comparison Table**
+## **4. Comparison Table**
 
 | Metric      | Focus                                  | Formula                     | Best Use Case                          |
 |-------------|----------------------------------------|-----------------------------|----------------------------------------|
@@ -290,7 +289,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ---
 
-### **Key Takeaways**
+-  **Key Takeaways**
 - **Precision** focuses on the accuracy of positive predictions.
 - **Recall** ensures that all actual positives are captured.
 - **F1 Score** provides a balanced metric when Precision and Recall need to be optimized together.
@@ -301,12 +300,11 @@ If Precision = 80% and Recall = 70%, then:
 
 ---
 
-**1. Definition**:  
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
 
 ---
 
-### 1.1 Formula:
+### 1 Formula:
 
 The formulas for **True Positive Rate (TPR)** and **False Positive Rate (FPR)** are:
 
@@ -322,31 +320,31 @@ Where:
 
 
 
-### 1.2 Best Use:
+### 2 Best Use:
 - Comparing classification models across different thresholds.
 - Suitable for balanced datasets.
 
 
 
-### 1.3 Limitations:
+### 3 Limitations:
 - May provide misleading results for highly imbalanced datasets.
 - Does not capture precision explicitly.
 
 
 
-### 1.4 Scale:
+### 4 Scale:
 - **Range**: 0 to 1 (Higher is better)
   - AUC = 1: Perfect classifier.
   - AUC = 0.5: No discriminative power (random guessing).
 
 
-### 1.5 Key Points:
+### 5 Key Points:
 - **High AUC** indicates better model performance in distinguishing between classes.
 - **Low AUC** suggests that the model may not perform well.
 - Useful for assessing binary classification models.
 
 
-
+### 6 Limitations:
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
 
 | **Metric**             | **Best Use**                                                    | **Limitation**                                          | **Scale**                 |
