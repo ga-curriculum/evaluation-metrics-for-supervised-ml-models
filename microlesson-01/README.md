@@ -4,43 +4,62 @@
 </h1>
 
    
-   **Table of Content**
-### [I. Introduction to Model Evaluation](#i-introduction-to-model-evaluation)
-- **[A. Purpose of Model Evaluation](#a-purpose-of-model-evaluation)**  
-  - [1. Assess Performance](#1-assess-performance)  
-  - [2. Generalization](#2-generalization)  
-  - [3. Compare Models](#3-compare-models)  
-  - [4. Improve Decision-Making](#4-improve-decision-making)
-  - [5.Discusion:Importance of Model Evalution](#5-Discussion-Importance-of-Model-Evalution)
-### [II. Evaluation Metrics for Classification Models](#ii-evaluation-metrics-for-classification-models)
-- **[A. Confusion Matrix](#a-confusion-matrix)**  
-- **[B. Accuracy Metric](#b-accuracy-metric)**  
-  - [1. Definition and How It Works](#1-definition-and-how-it-works)  
-  - [2. Advantages and Limitations of Accuracy](#2-advantages-and-limitations-of-accuracy)  
-  - [3. Alternatives to Accuracy](#3-alternatives-to-accuracy)  
-- **[C. Precision, Recall, and F1 Score](#c-precision-recall-and-f1-score)**  
-  - [1. Precision](#1-precision)  
-  - [2. Recall (Sensitivity)](#2-recall-sensitivity)  
-  - [3. F1 Score](#3-f1-score)  
-  - [4. Comparison Table of Metrics](#4-comparison-table-of-metrics)  
-- **[D. ROC-AUC](#d-roc-auc)**  
-  - [1. Definition and Use Cases](#1-definition-and-use-cases)  
-  - [2. Key Points and Limitations](#2-key-points-and-limitations)  
-### [III. Evaluation Metrics for Regression Models](#iii-evaluation-metrics-for-regression-models)
-- **[A. Mean Absolute Error (MAE)](#a-mean-absolute-error-mae)**  
-- **[B. Mean Squared Error (MSE)](#b-mean-squared-error-mse)**  
-- **[C. Root Mean Squared Error (RMSE)](#c-root-mean-squared-error-rmse)**  
-- **[D. R-Squared](#d-r-squared)**  
-  - [1. Best Use Cases and Limitations](#1-best-use-cases-and-limitations)  
-  - [2. Comparison Table of Regression Metrics](#2-comparison-table-of-regression-metrics)  
-### [IV. Exercises and Discussions](#iv-exercises-and-discussions) 
-- **[A. Exploring Classification Metrics](#a-exploring-classification-metrics)**  
-- **[B. Interpreting Regression Metrics](#b-interpreting-regression-metrics)**  
-### [V. Summary and Key Takeaways](#v-summary-and-key-takeaways) 
-- **[A. Summary of Metrics](#a-summary-of-metrics)**  
-  - [1. Classification Metrics](#1-classification-metrics)  
-  - [2. Regression Metrics](#2-regression-metrics)  
-- **[B. Key Takeaways](#b-key-takeaways)**  
+  ### Table of Contents
+
+### [I. Introduction to Machine Learning Workflow](#i-introduction-to-machine-learning-workflow)  
+- **[A. Importance of the ML Workflow](#a-importance-of-the-ml-workflow)**  
+- **[B. Discussion: Understanding the Importance of the ML Workflow](#b-discussion-understanding-the-importance-of-the-ml-workflow)**  
+
+### [II. Key Steps in the Machine Learning Workflow](#ii-key-steps-in-the-machine-learning-workflow)  
+- **[A. Problem Definition](#a-problem-definition)**  
+  - [1. Key Elements of Problem Definition](#1-key-elements-of-problem-definition)  
+  - [2. Questions to Ask During Problem Definition](#2-questions-to-ask-during-problem-definition)  
+  - [3. Example: Customer Churn Prediction](#3-example-customer-churn-prediction)  
+  - [4. Importance of Proper Problem Definition](#4-importance-of-proper-problem-definition)  
+
+### [III. Data Collection](#iii-data-collection)  
+- **[A. Steps in Data Collection](#a-steps-in-data-collection)**  
+- **[B. Challenges in Data Collection](#b-challenges-in-data-collection)**  
+- **[C. Best Practices for Data Collection](#c-best-practices-for-data-collection)**  
+- **[D. Activity: Evaluating and Improving Data Collection](#d-activity-evaluating-and-improving-data-collection)**  
+- **[E. Discussion](#e-discussion)**  
+
+### [IV. Data Preprocessing](#iv-data-preprocessing)  
+- **[A. Key Steps in Data Preprocessing](#a-key-steps-in-data-preprocessing)**  
+- **[B. Challenges in Data Preprocessing](#b-challenges-in-data-preprocessing)**  
+- **[C. Best Practices for Data Preprocessing](#c-best-practices-for-data-preprocessing)**  
+
+### [V. Exploratory Data Analysis (EDA)](#v-exploratory-data-analysis-eda)  
+- **[A. Goals of EDA](#a-goals-of-eda)**  
+- **[B. Key Steps in Exploratory Data Analysis](#b-key-steps-in-exploratory-data-analysis)**  
+  - [1. Univariate Analysis](#1-univariate-analysis)  
+  - [2. Bivariate Analysis](#2-bivariate-analysis)  
+  - [3. Multivariate Analysis](#3-multivariate-analysis)  
+- **[C. Common Techniques in EDA](#c-common-techniques-in-eda)**  
+- **[D. Feature Engineering](#d-feature-engineering)**  
+- **[E. Activity: Applying Exploratory Data Analysis](#e-activity-applying-exploratory-data-analysis)**  
+
+### [VI. Bias, Variance, and Bias-Variance Tradeoff](#vi-bias-variance-and-bias-variance-tradeoff)  
+- **[A. Understanding Bias and Variance](#a-understanding-bias-and-variance)**  
+- **[B. Detecting Bias-Variance Issues](#b-detecting-bias-variance-issues)**  
+- **[C. Addressing the Tradeoff](#c-addressing-the-tradeoff)**  
+
+### [VII. Train-Test Splitting](#vii-train-test-splitting)  
+- **[A. Key Concepts](#a-key-concepts)**  
+- **[B. Best Practices](#b-best-practices)**  
+
+### [VIII. Cross Validation](#viii-cross-validation)  
+- **[A. Step-by-Step Process](#a-step-by-step-process)**  
+- **[B. Example Illustration](#b-example-illustration)**  
+- **[C. Key Considerations](#c-key-considerations)**  
+- **[D. Advantages of Cross-Validation](#d-advantages-of-cross-validation)**  
+
+### [IX. Breaking Down a Problem to Identify Challenges](#ix-breaking-down-a-problem-to-identify-challenges)  
+- **[A. Addressing Key Machine Learning Challenges](#a-addressing-key-machine-learning-challenges)**  
+- **[B. Examples of Challenges in ML Projects](#b-examples-of-challenges-in-ml-projects)**  
+- **[C. Discussion: Ways to Address Challenges in Accuracy, Latency, and Cost](#c-discussion-ways-to-address-challenges-in-accuracy-latency-and-cost)**  
+- **[D. Activity: Proposing Solutions for Real-World ML Challenges](#d-activity-proposing-solutions-for-real-world-ml-challenges)**  
+- **[E. Conclusion](#e-conclusion)**  
 
 
 ## Learning Objectives  
