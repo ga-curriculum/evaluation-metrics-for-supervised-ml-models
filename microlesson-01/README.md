@@ -552,11 +552,11 @@ Here, 60% of the variance in the dependent variable is explained by the model. T
 | Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
 | R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
 
-## IV.  Exercises and Discussions (10 Mins)
+### IV.  Exercises and Discussions (10 Mins)
 
 - **Classification Metrics Exercise**
 
-## **Dataset**
+#### **Dataset**
 
 Below is a dataset containing **predicted labels**, **actual labels**, and **probabilities** for a binary classification task.
 
@@ -575,9 +575,9 @@ Below is a dataset containing **predicted labels**, **actual labels**, and **pro
 
 ---
 
-## **Questions**
+#### **Questions**
 
-### **1. Confusion Matrix**
+#### **1. Confusion Matrix**
 - Construct a confusion matrix using the predicted and actual labels and calculate Precission , RecalL and F-1 Score
 - Identify the following:
   - True Positives (TP)
@@ -587,12 +587,12 @@ Below is a dataset containing **predicted labels**, **actual labels**, and **pro
 
 ---
 
-## **Expected Learning Outcomes**
+#### **Expected Learning Outcomes**
 - Understand and calculate classification metrics (Accuracy, Precision, Recall, F1-Score).
 
 ---
 
-### **B : Interpreting Regression Metrics**
+#### **B : Interpreting Regression Metrics**
 
 - **Scenario Description:** Imagine you are building a regression model to predict house prices in a metropolitan area. After training the model, you obtain the following metrics:
 
@@ -613,7 +613,7 @@ Below is a dataset containing **predicted labels**, **actual labels**, and **pro
 - **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
 
 
-#### ** ShopSmart Examples**
+- #### ** ShopSmart Examples**
 
 - **MAE Example**:  
 ShopSmart uses MAE to evaluate its sales prediction model. If the predicted daily revenue differs from the actual revenue by an average of $500, MAE provides a clear understanding of the average prediction error, helping refine revenue forecasts.
