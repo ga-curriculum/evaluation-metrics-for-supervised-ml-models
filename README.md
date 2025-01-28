@@ -1,7 +1,7 @@
 <h1>
   <span class="prefix"></span>
   <span class="headline">
-Evaluation-Metrics-for-Supervised-ML-Models
+Evaluation Metrics-for Supervised ML Models
 </span>
 </h1>
 
