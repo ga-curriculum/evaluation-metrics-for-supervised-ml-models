@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">[Evaluation Metrics for Supervised ML Models]</span>
+  <span class="headline">Evaluation Metrics for Supervised ML Models</span>
   <span class="subhead"> Model Performance Across Regression & Classification Tasks </span>
 </h1>
 
@@ -64,33 +64,14 @@ Model evaluation is the process of assessing how well a machine learning model p
 #### **1. Assess Performance**  
 The primary purpose of model evaluation is to measure the model's performance using relevant metrics. For classification, metrics like accuracy, precision, and recall are used, while regression models often use mean squared error (MSE) or mean absolute error (MAE). Performance evaluation helps determine whether the model meets the task's requirements.
 
-**ShopSmart Example:**  
-ShopSmart evaluates the *Personalized Recommendations* feature by tracking metrics like click-through rate (CTR). For instance, if users viewing "Winter Jackets" are clicking on 35% of recommendations for related products like "Woolen Scarves," the system’s recommendation model is deemed successful.
-
-
 #### **2. Generalization**  
 Generalization measures how well a model performs on unseen or new data. A model should not only perform well on the training data but also generalize effectively to diverse datasets. Techniques such as cross-validation or testing on holdout data are used to evaluate generalization.
-
-**ShopSmart Example:**  
-The *Price Alerts* feature is tested on various product categories to ensure it works for diverse user needs. For example, if a user tracking smartphones gets an alert for a price drop, and another user tracking groceries receives similar timely notifications, it confirms the system generalizes well across product types.
-
 
 #### **3. Compare Models**  
 Model evaluation helps compare multiple algorithms or versions to identify the best-performing one. Using consistent metrics, such as F1-score or RMSE, ensures a fair comparison, enabling the selection of the most effective model for deployment.
 
-**ShopSmart Example:**  
-ShopSmart tests two algorithms for *Spending Insights*: one using historical spending trends and another employing real-time budgeting. If the second model helps users reduce overspending by 20% compared to the first, it is chosen for deployment as it better addresses user needs.
-
-
 #### **4. Improve Decision-Making**  
 The ultimate goal of model evaluation is to improve decision-making by ensuring the model is reliable and produces actionable results. A well-evaluated model enables businesses or users to make data-driven decisions with confidence.
-
-**ShopSmart Example:**  
-The *Spending Insights* feature helps users make better decisions by providing actionable insights. For instance, if a user’s monthly report highlights overspending on luxury items and suggests reducing purchases in that category, the model supports smarter budgeting and financial planning.
-
-
-#### **5. Discussion:Importance of Model Evalution**
-ShopSmart's improper model evaluation caused misaligned customer segmentation, leading to irrelevant offers, a flawed fraud detection model missing fraudulent transactions, and a poorly-performing recommendation system. Customers faced dissatisfaction and distrust, while the business suffered financial losses and reputational damage. Robust metrics like Silhouette Score and AUC-ROC could have prevented these issues.
 
 ---
 
@@ -112,26 +93,26 @@ The confusion matrix is a performance evaluation tool for classification models.
 
 ### 1 **Key Terms in the Confusion Matrix**
 
-   - **True Positive (TP)**:  
+  **True Positive (TP)**:  
    - Instances where the model correctly predicts the positive class.  
    - Example: A spam email correctly classified as spam.
 
-   - **True Negative (TN)**:  
+  **True Negative (TN)**:  
    - Instances where the model correctly predicts the negative class.  
    - Example: A legitimate email correctly classified as not spam.
 
-   - **False Positive (FP)**:  
+  **False Positive (FP)**:  
    - Instances where the model incorrectly predicts the positive class.  
    - Example: A legitimate email incorrectly classified as spam (Type I error).
 
-   - **False Negative (FN)**:  
+  **False Negative (FN)**:  
    - Instances where the model incorrectly predicts the negative class.  
    - Example: A spam email incorrectly classified as not spam (Type II error).
 
 
 ---
 
-**B Accuracy Metric**
+### **B Accuracy Metric**
 
 **1. How it Works**
 
@@ -210,13 +191,8 @@ Where:
 - **TP (True Positive):** Correctly predicted positive instances.
 - **FP (False Positive):** Instances incorrectly predicted as positive.
 
-- **Use Case**:  
+**Use Case**:  
 Precision is useful when the cost of false positives is high, such as in spam detection, where incorrectly marking legitimate emails as spam can be problematic.
-
--**Example**:  
-If a model predicts 100 emails as spam, and 80 of them are actually spam, then:
-- **TP = 80**, **FP = 20**
-- Precision = 80 / (80 + 20) = 0.8 = 80%
 
 ---
 
@@ -236,11 +212,6 @@ Where:
 - **Use Case**:  
 Recall is critical when missing positive instances has severe consequences, such as in disease diagnosis, where failing to detect a condition can be life-threatening.
 
-- **Example**:  
-If there are 100 spam emails and the model correctly identifies 80 of them, but misses 20:
-- **TP = 80**, **FN = 20**
-- Recall = 80 / (80 + 20) = 0.8 = 80%
-
 ---
 
 #### **3. F1 Score**
@@ -248,21 +219,17 @@ If there are 100 spam emails and the model correctly identifies 80 of them, but 
 **Definition**:  
 The F1 Score is the harmonic mean of Precision and Recall. It balances the trade-off between Precision and Recall, especially useful when the dataset is imbalanced.
 
-- **Formula**:  
+**Formula**:  
 ```
 F1 Score = 2 * (Precision * Recall) / (Precision + Recall)
 ```
 
-- **Use Case**:  
+**Use Case**:  
 The F1 Score is ideal when both false positives and false negatives are equally costly, such as in fraud detection.
-
-- **Example**:  
-If Precision = 80% and Recall = 70%, then:
-- F1 Score = 2 * (0.8 * 0.7) / (0.8 + 0.7) = 0.746 = 74.6%
 
 ---
 
-#### **4. Comparison Table**
+#### **4. Comparison**
 
 | Metric      | Focus                                  | Formula                     | Best Use Case                          |
 |-------------|----------------------------------------|-----------------------------|----------------------------------------|
@@ -272,7 +239,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ---
 
--  **Key Takeaways**
+**Key Takeaways**
 - **Precision** focuses on the accuracy of positive predictions.
 - **Recall** ensures that all actual positives are captured.
 - **F1 Score** provides a balanced metric when Precision and Recall need to be optimized together.
@@ -283,7 +250,7 @@ If Precision = 80% and Recall = 70%, then:
 
 ROC-AUC measures the ability of a classifier to distinguish between classes by plotting the True Positive Rate (TPR) against the False Positive Rate (FPR) at various thresholds. The Area Under Curve (AUC) represents the overall performance of the model.
 
-#### 1 Formula:
+#### 1. Formula:
 
 The formulas for **True Positive Rate (TPR)** and **False Positive Rate (FPR)** are:
 
@@ -299,31 +266,31 @@ Where:
 
 
 
-#### 2 Best Use:
+#### 2. Best Use:
 - Comparing classification models across different thresholds.
 - Suitable for balanced datasets.
 
 
 
-#### 3 Limitations:
+#### 3. Limitations:
 - May provide misleading results for highly imbalanced datasets.
 - Does not capture precision explicitly.
 
 
 
-#### 4 Scale:
+#### 4. Scale:
 - **Range**: 0 to 1 (Higher is better)
   - AUC = 1: Perfect classifier.
   - AUC = 0.5: No discriminative power (random guessing).
 
 
-#### 5 Key Points:
+#### 5. Key Points:
 - **High AUC** indicates better model performance in distinguishing between classes.
 - **Low AUC** suggests that the model may not perform well.
 - Useful for assessing binary classification models.
 
 
-#### 6 Limitations:
+#### 6. Limitations of Classification Metrics:
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
 
 | **Metric**             | **Best Use**                                                    | **Limitation**                                          | **Scale**                 |
@@ -334,9 +301,9 @@ This table summarizes key classification metrics, their best use cases, limitati
 | **F1 Score**           | Imbalanced datasets, balancing precision and recall.           | May not distinguish well when precision or recall is highly imbalanced. | 0 to 1 (higher is better) |
 | **ROC-AUC**            | Comparing models across thresholds for balanced datasets.      | Can be misleading for imbalanced datasets.            | 0 to 1 (higher is better) |
 
-- **Exploring Classification Metrics**
+**Exploring Classification Metrics**
 
-- **Scenario Description:** Imagine you are working on a binary classification model to predict whether a customer will churn (1) or not churn (0). Your team has just completed the model's training phase and generated the following metrics from the evaluation process:
+- **Scenario:** Imagine you are working on a binary classification model to predict whether a customer will churn (1) or not churn (0). Your team has just completed the model's training phase and generated the following metrics from the evaluation process:
 
   | **Metric**       | **Value** |
   |-------------------|-----------|
@@ -346,7 +313,7 @@ This table summarizes key classification metrics, their best use cases, limitati
   | F1 Score          | 82%       |
   | ROC-AUC           | 0.88      |
 
-- **Discussion Questions:**
+** 🗣️ Discussion Questions:**
   - Based on the metrics provided, what can you infer about the model's performance? Which metric would you prioritize for this task, and why?
   - If the cost of a false positive is higher than a false negative, which metric should be given more weight, and why?
   - How might you interpret the high recall in the context of customer churn? What could be the trade-offs of this emphasis on recall?
@@ -358,9 +325,9 @@ This table summarizes key classification metrics, their best use cases, limitati
 ### III. Evaluation Metrics for Regression Models (35 Mins)
 Regression tasks involve predicting continuous values. Metrics to evaluate regression models include:
 
- **A. Mean Absolute Error (MAE)**
+#### **A. Mean Absolute Error (MAE)**
 
- **1 Definition**
+ **1. Definition**
 The **Mean Absolute Error (MAE)** is a commonly used metric for evaluating the performance of regression models. It calculates the average absolute difference between the predicted values and the actual values.
 
 The formula for MAE is:
@@ -376,29 +343,29 @@ MAE = (1/n) * Σ |y_i - ŷ_i|
 
  ŷ_i: The predicted value.
  
- **2. Key Characteristics**
+#### **2. Key Characteristics**
 - **Range**: MAE is always non-negative (\( MAE \geq 0 \)). A value of 0 indicates perfect predictions.
 - **Units**: The error is expressed in the same units as the target variable.
 - **Sensitivity**: MAE treats all errors equally, without emphasizing large or small errors.
 
-**3. Advantages**
+####**3. Advantages**
 - Easy to understand and interpret.
 - Not overly sensitive to outliers compared to metrics like Mean Squared Error (MSE).
 
- **4. Limitations**
+#### **4. Limitations**
 - MAE does not penalize large errors more heavily than small ones, which might be undesirable in some cases.
 - It may not capture the variability of errors as effectively as some other metrics.
 
-**5. Use Cases**
+####**5. Use Cases**
 - Ideal for applications where interpretability of error magnitude is crucial.
 - Suitable when all prediction errors should be treated equally, regardless of size.
 
 ---
 
-- **B. (Mean Squared Error (MSE)**
+### **B. (Mean Squared Error (MSE)**
   
 
-**1. Definition**
+#### **1. Definition**
 The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models.
 
 The formula for MSE is:
@@ -410,27 +377,27 @@ Where:
 - **y_i**: The actual value.
 - **ŷ_i**: The predicted value.
 
-**2. Key Characteristics**
+#### **2. Key Characteristics**
 - **Range**: MSE ≥ 0, with 0 indicating perfect predictions.
 - **Penalization**: Larger errors are penalized more heavily because they are squared.
 - **Units**: The error is expressed in squared units of the target variable.
 
-**3. Advantages**
+#### **3. Advantages**
 1. Sensitive to large errors, making it useful when avoiding significant deviations is crucial.
 2. Differentiable, making it ideal for optimization in machine learning algorithms.
 
-**4.  Limitations**
+#### **4.  Limitations**
 1. Not robust to outliers, as large errors disproportionately affect the MSE value.
 2. Difficult to interpret due to its squared units.
 
 ---
 
-- **C Root Mean Squared Error (RMSE)**
+## **C Root Mean Squared Error (RMSE)**
 
 Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes.
 
 
-**1.Formula**
+#### **1.Formula**
 RMSE = sqrt( (1/n) * Σ(yᵢ - ŷᵢ)² )
 
 Where:
@@ -440,26 +407,25 @@ Where:
 
 
 
-**2. Key Characteristics** 
+#### **2. Key Characteristics** 
 - **Range:** RMSE ranges from 0 to infinity, where lower values indicate better model performance.
 - **Impact of Outliers:** RMSE is strongly influenced by outliers as it squares the errors before averaging them.
 - **Units:** RMSE has the same unit as the dependent variable, making it interpretable in the context of the data.
 
 
 
-**3. Advantages**
+#### **3. Advantages**
 1. Provides a direct interpretation of error magnitude.
 2. Useful for comparing different regression models.
 
 
 
-**4. Limitations**
+#### **4. Limitations**
 1. Strongly influenced by outliers due to squaring of errors.
 2. Does not provide information about the direction of errors (over or underestimation).
 
 
-
-- **Example Calculation**
+#### **Example Calculation**
 Consider a ShopSmart has a dataset with the following actual and predicted values:
 
 | Actual Value (yᵢ)       | Predicted Value (ŷᵢ)          |
@@ -486,23 +452,22 @@ The RMSE is approximately 0.505.
 
 ---
 
-#### **D. R-Squared**
+### **D. R-Squared**
 
- Overview
 R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model.
 
-**1. Definition** 
+#### **1. Definition** 
 R-Squared represents the proportion of the variance in the dependent variable that is predictable from the independent variables.
 
 
-**2. Formula**
+#### **2. Formula**
 R² = 1 - (SS_res / SS_tot)
 
 Where:
 - SS_res: Residual sum of squares (sum of squared differences between actual and predicted values)
 - SS_tot: Total sum of squares (sum of squared differences between actual values and the mean of the actual values)
 
-**3. Characteristics**
+#### **3. Characteristics**
 - **Range:** 0 to 1, where 1 indicates a perfect fit.
 - **Interpretation:** Higher values suggest a better model fit.
 
@@ -609,26 +574,9 @@ Below is a dataset containing **predicted labels**, **actual labels**, and **pro
   - With an R-Squared value of 0.85, how well is the model explaining the variance in house prices? What might this indicate about features not included in the model?
   - Based on these metrics, what steps would you take to improve the model's performance? Consider data preprocessing, feature engineering, or adjustments to the model itself.
 
-- **Objective:** Students will analyze the provided regression metrics, interpret their implications, and suggest actionable steps for improving the model's performance based on the context.
+---
 
-
-- #### ** ShopSmart Examples**
-
-- **MAE Example**:  
-ShopSmart uses MAE to evaluate its sales prediction model. If the predicted daily revenue differs from the actual revenue by an average of $500, MAE provides a clear understanding of the average prediction error, helping refine revenue forecasts.
-
-- **MSE Example**:  
-ShopSmart applies MSE to emphasize large errors in predicting product demand. For example, overestimating demand for a product by 1,000 units significantly impacts inventory management, and MSE highlights such errors.
-
-- **RMSE Example**:  
-ShopSmart uses RMSE to assess its recommendation system's performance. If RMSE for predicting user spending patterns is $300, it provides an error magnitude in dollar terms, offering actionable insights.
-
-- **R-Squared Example**:  
-ShopSmart evaluates the fit of its seasonal sales prediction model using R-Squared. If the model explains 85% of the variance in sales, it shows how well the model captures patterns in the data, aiding decision-making during peak seasons.
-
-By selecting metrics like MAE, MSE, RMSE, or R-Squared based on specific goals, ShopSmart ensures its models are optimized for tasks like sales forecasting, inventory planning, and customer behavior analysis.
-
-## **V. Summary and Key Takeaways**(5 Mins)
+## **V. Summary and Key Takeaways**
 
 #### **Summary**
 - Regression metrics like Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-Squared provide essential insights into the performance of regression models.
