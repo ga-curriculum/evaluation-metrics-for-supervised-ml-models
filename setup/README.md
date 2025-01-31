@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">[tktk Headline]</span>
+  <span class="headline">Evaluation Metrics for Supervised ML Models</span>
   <span class="subhead">Setup</span>
 </h1>
 
@@ -13,11 +13,11 @@ Open your Terminal application and navigate to your <code class="filepath">~/cod
 cd ~/code/ga/lectures
 ```
 
-Make a new directory called <code class="filepath">tktk-module-name</code>, then enter this directory:
+Make a new directory called <code class="filepath">evaluation-metrics-for-supervised-ml-models</code>, then enter this directory:
 
 ```bash
-mkdir tktk-module-name
-cd tktk-module-name
+mkdir evaluation-metrics-for-supervised-ml-models
+cd evaluation-metrics-for-supervised-ml-models
 ```
 
 Open the contents of the directory in VS Code:

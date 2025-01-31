@@ -1,26 +1,27 @@
 <!-- ! Do not delete or rename this file! -->
 <h1>
   <span class="prefix"></span>
-  <span class="headline">[tktk Headline]</span>
+  <span class="headline">Evaluation Metrics for Supervised ML Models</span>
 </h1>
 
-tktk Add some default course navigation content here. This landing page will be used when a student's course cannot be determined, so don't include any course-specific details.
+## About
+
+This session explores crucial evaluation metrics for supervised machine learning models. It delves into methods to measure and interpret model performance effectively. Ideal for data enthusiasts, it builds a strong foundation in model evaluation techniques. By the end of this session, you will be able to:  
+- Explain the importance of evaluating machine learning models, highlighting their role in improving predictive performance and decision-making.  
+- Identify key metrics for evaluating both classification and regression tasks, such as accuracy, precision, recall, F1-score, mean squared error, and R-squared.  
+- Analyze machine learning tasks and datasets to determine the most appropriate evaluation metrics for the context.  
+- Interpret evaluation metrics to assess the performance of supervised machine learning models in real-world applications.  
+- Apply foundational concepts of evaluation to critique and improve supervised ML models effectively.
 
 ## Content
 
 | Lesson | Est. Delivery Time | Skills |
 | ------ |:------------------:| ------ |
-| [Setup](../setup/README.md)                          | -- | Set up the development environment. |
-| [Concepts](../concepts/README.md)                    | -- | tktk Skills covered.                |
-| [tktk Microlesson Name](../microlesson-01/README.md) | -- | tktk Skills covered.                |
-| **Total content**                                    | -- |                                     |
-
-## Level Up content
-
-| Lesson | Est. Delivery Time | Skills |
-| ------ |:------------------:| ------ |
-| [tktk Microlesson Name](../microlesson-02/README.md) | -- | tktk Skills covered. |
-| **Total Level Up content**                           | -- |                      |
+| [Introduction to Model Evaluation](../introduction-to-model-evaluation/README.md) | 10 min | Explain the need for evaluating ML models.|
+| [Evaluation Metrics for Classification Models](../evaluation-metrics-for-classification-models/README.md) | 35 min | Evaluate and summarize the performance of classification models.|
+| [Evaluation Metrics for Regression Models](../evaluation-metrics-for-regression-models/README.md) | 35 min | Evaluate and summarize the performance of regression models.|
+| [**Activity**: Exercises and Discussions](../activity-exercises-and-discussions/README.md) | 10 min | tktk Skills to cover                |
+| **Total content**                                   | 1 hr 30 min |                                     |
 
 ## References
 
