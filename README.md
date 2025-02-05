@@ -22,29 +22,3 @@ This session explores crucial evaluation metrics for supervised machine learning
 | [**Activity**: Exercises and Discussions](./activity-exercises-and-discussions/README.md) | 10 min | tktk Skills to cover                |
 | **Total content**                                   | 1 hr 30 min |                                     |
 
-## References
-
-📖 [Reference Materials](./references/README.md)
-
-## Internal
-
-### Prerequisites
-
-- Quick Refresher for ML
-
-
-### Course landing pages
-
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/evaluation-metrics-for-supervised-ml-models/canvas-landing-pages/fallback.html)
-
-### Resources
-
-✏️ [Instructor Guide](./internal-resources/instructor-guide.md)
-
-🎥 [Video Hub](./internal-resources/video-hub.md)
-
-🏗️ [Release Notes](./internal-resources/release-notes.md)
-
----
-
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
