@@ -19,6 +19,6 @@ This session explores crucial evaluation metrics for supervised machine learning
 | [Introduction to Model Evaluation](./introduction-to-model-evaluation/README.md) | 10 min | Explain the need for evaluating ML models.|
 | [Evaluation Metrics for Classification Models](./evaluation-metrics-for-classification-models/README.md) | 35 min | Evaluate and summarize the performance of classification models.|
 | [Evaluation Metrics for Regression Models](./evaluation-metrics-for-regression-models/README.md) | 35 min | Evaluate and summarize the performance of regression models.|
-| [**Activity**: Exercises and Discussions](./activity-exercises-and-discussions/README.md) | 10 min | tktk Skills to cover                |
+| [**Activity**: Exercises and Discussions](./activity-exercises-and-discussions/README.md) | 10 min | Skills to cover                |
 | **Total content**                                   | 1 hr 30 min |                                     |
 
