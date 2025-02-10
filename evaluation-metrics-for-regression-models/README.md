@@ -37,6 +37,16 @@ Where:
 - Ideal for applications where interpretability of error magnitude is crucial.
 - Suitable when all prediction errors should be treated equally, regardless of size.
 
+### Real-World Applications of MAE
+- **House Price Prediction:** When dollar amounts need direct interpretation.
+- **Temperature Forecasting:** Where small and large errors are equally important.
+- **Inventory Management:** For stock level predictions where interpretability matters.
+
+### Practical Implications of MAE
+- Easy to explain to stakeholders - "On average, our predictions are off by X units".
+- Useful when outliers should not have outsized impact on the evaluation.
+- Best for scenarios where error interpretation needs to be in the same units as the target.
+
 ## Metric # 2: Mean Squared Error (MSE)
 The **Mean Squared Error (MSE)** is a regression evaluation metric that measures the average of the squared differences between the predicted values and the actual values. It is widely used in regression analysis and machine learning to evaluate the performance of models. The formula for MSE is:
 ```
@@ -59,6 +69,20 @@ Where:
 ### Limitations
 - Not robust to outliers, as large errors disproportionately affect the MSE value.
 - Difficult to interpret due to its squared units.
+
+### Use Cases
+- Evaluating the performance of regression models.
+- Comparing multiple models to identify the one with the best fit.
+
+### Real-World Applications of MSE
+- **Financial Market Predictions:** Where large errors are particularly costly.
+- **Load Forecasting:** For power grid management where large deviations are critical.
+- **Quality Control:** When large deviations from specifications are especially problematic.
+
+### Practical Implications of MSE
+- Heavily penalizes large errors, making it useful for critical systems.
+- Provides a differentiable loss function for optimization.
+- Good for comparing models when large errors are unacceptable.
 
 ## Metric # 3: Root Mean Squared Error (RMSE)
 Root Mean Squared Error (RMSE) is one of the most commonly used metrics for evaluating the performance of regression models. It measures the average magnitude of errors between predicted values and actual values, providing insights into how well a model predicts continuous outcomes. The formula for calculating Root Mean Squared Error is:
@@ -111,6 +135,15 @@ Consider a ShopSmart has a dataset with the following actual and predicted value
 
 The RMSE is approximately 0.505.
 
+### Real-World Applications of RMSE
+- **Sales Forecasting:** When errors need to be in the same units as sales figures.
+- **Population Predictions:** For demographic modeling with interpretable error margins.
+- **Sensor Calibration:** Where measurement accuracy is critical.
+
+### Practical Implications of RMSE
+- Provides error measurements in the same units as the target variable.
+- Balances interpretability with sensitivity to large errors.
+- Useful for comparing models across different scales.
 
 ## Metric # 4: R-Squared
 R-Squared (also called the coefficient of determination) is a statistical metric used to evaluate the goodness of fit of a regression model. It indicates how well the independent variables explain the variability of the dependent variable in the model. R-Squared represents the proportion of the variance in the dependent variable that is predictable from the independent variables. The formula for calculating R-Squared is:
@@ -130,7 +163,6 @@ Where:
 ### Use Cases
 - Evaluating the performance of regression models.
 - Comparing multiple models to identify the one with the best fit.
-
 
 ### Example 1: Simple Linear Regression
 Consider a regression model where:
@@ -156,10 +188,36 @@ R² = 1 - (120 / 300) = 0.6
 ```
 Here, 60% of the variance in the dependent variable is explained by the model. This result may suggest that additional variables or interactions could improve the model fit.
 
+### Real-World Applications of R-Squared
+- **Economic Modeling:** Understanding how well variables explain economic outcomes.
+- **Scientific Research:** Evaluating the strength of relationships between variables.
+- **Product Development:** Assessing how well features predict customer satisfaction.
+
+### Practical Implications of R-Squared
+- Helps communicate model performance to non-technical stakeholders.
+- Provides context for how much variance is explained by the model.
+- Useful for feature selection and model comparison.
+
+### Choosing the Right Regression Metric
+| Use Case | Recommended Metric | Reason |
+|----------|-------------------|---------|
+| Stakeholder Communication | MAE | Most intuitive to explain |
+| Critical Systems | MSE/RMSE | Penalizes large errors |
+| Model Comparison | R-Squared | Scale-independent comparison |
+| Feature Selection | R-Squared | Shows explanatory power |
+
 ## Comparison of Regression Model Metrics
 | Metric Name| Best Use| Limitation| Scale|
 |------------|---------|-----------|------|
-| Mean Absolute Error (MAE) | When interpretability is important and absolute errors are meaningful.                         | Less sensitive to outliers compared to other metrics.                                         | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
-| Mean Squared Error (MSE) | When large errors should be penalized more significantly than smaller ones.                     | Sensitive to outliers due to the squaring of errors.                                           | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
-| Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable.                 | More challenging to interpret compared to MAE and affected by outliers.                     | 0 to ∞ (lower is better, 0 indicates perfect accuracy).                                       |
-| R-Squared               | To evaluate the overall fit of the model and how well it explains variance.                    | Does not indicate how well the model performs on unseen data.                                  | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
+| Mean Absolute Error (MAE) | When interpretability is important and absolute errors are meaningful. | Less sensitive to outliers compared to other metrics. | 0 to ∞ (lower is better, 0 indicates perfect accuracy). |
+| Mean Squared Error (MSE) | When large errors should be penalized more significantly than smaller ones. | Sensitive to outliers due to the squaring of errors. | 0 to ∞ (lower is better, 0 indicates perfect accuracy). |
+| Root Mean Squared Error (RMSE) | When error magnitude should be in the same units as the dependent variable. | More challenging to interpret compared to MAE and affected by outliers. | 0 to ∞ (lower is better, 0 indicates perfect accuracy). |
+| R-Squared | To evaluate the overall fit of the model and how well it explains variance. | Does not indicate how well the model performs on unseen data. | 0 to 1 (1 indicates the model explains all variance; negative values possible for poor models). |
+
+### Additional Guidance for Metric Selection
+| Use Case | Recommended Metric | Reason |
+|----------|-------------------|---------|
+| Stakeholder Communication | MAE | Most intuitive to explain |
+| Critical Systems | MSE/RMSE | Penalizes large errors |
+| Model Comparison | R-Squared | Scale-independent comparison |
+| Feature Selection | R-Squared | Shows explanatory power |

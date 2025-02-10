@@ -72,6 +72,12 @@ Accuracy = 90 / 100 = 0.9 = 90%
 ### Limitations of Accuracy
 1. **Not Suitable for Imbalanced Datasets:** Accuracy can be misleading when one class dominates the dataset. For example, in a dataset with 95% negative instances, a model that always predicts "negative" would have 95% accuracy but is not useful.
 2. **Does Not Differentiate Between Types of Errors:** Treats false positives and false negatives equally, which might not align with real-world requirements.
+3. **Can Hide Overfitting:** A high accuracy score on training data compared to test data can indicate overfitting. This means the model has memorized the training data rather than learning generalizable patterns.
+
+### Real-World Applications of Accuracy
+- **Quality Control:** In manufacturing, where defect detection needs balanced error costs.
+- **Document Classification:** When categorizing documents into different types with similar importance.
+- **Basic Image Recognition:** For initial model validation in simple image classification tasks.
 
 ### When to Use Accuracy
 - **Balanced Datasets:** Accuracy works well when the dataset has an equal distribution of classes.
@@ -101,6 +107,11 @@ Where:
  
 Precision is useful when the cost of false positives is high, such as in spam detection where incorrectly marking legitimate emails as spam can be problematic.
 
+### Real-World Applications of Precision
+- **Spam Detection:** Where marking legitimate emails as spam is costly.
+- **Medical Screening:** When false positives lead to unnecessary, expensive tests.
+- **Fraud Detection:** Where false accusations can damage customer relationships.
+
 ### Recall (_also called Sensitivity or True Positive Rate_)
 
 Recall measures the proportion of correctly predicted positive observations out of all actual positive observations. The formula for recall is:
@@ -114,6 +125,11 @@ Where:
 
 Recall is critical when missing positive instances has severe consequences, such as in disease diagnosis where failing to detect a condition can be life-threatening.
 
+### Real-World Applications of Recall
+- **Disease Detection:** Where missing a positive case could be life-threatening.
+- **Criminal Activity Detection:** When failing to identify suspicious behavior is high-risk.
+- **Mechanical Failure Prediction:** Where missing potential equipment failures is costly.
+
 ### F1 Score 
 The F1 Score is the harmonic mean of Precision and Recall. It balances the trade-off between Precision and Recall, especially useful when the dataset is imbalanced. The formula for F1 score is:
 ```
@@ -121,6 +137,11 @@ F1 Score = 2 * (Precision * Recall) / (Precision + Recall)
 ```
 
 The F1 Score is ideal when both false positives and false negatives are equally costly, such as in fraud detection.
+
+### Real-World Applications of F1 Score
+- **Search Results Ranking:** Balancing relevance and completeness.
+- **Content Recommendation:** Finding the right mix of suggested items.
+- **Customer Churn Prediction:** Identifying at-risk customers accurately.
 
 ### Comparison chart
 
@@ -158,6 +179,11 @@ It is best suited for:
 ### Limitations
 - It may provide misleading results for highly imbalanced datasets.
 - It does not capture precision explicitly.
+
+### Real-World Applications of ROC-AUC
+- **Credit Scoring:** Evaluating risk assessment models.
+- **Medical Diagnosis:** Comparing different diagnostic tests.
+- **Marketing Campaign Targeting:** Assessing customer response prediction models.
 
 ## Comparison of Classification Model Metrics
 This table summarizes key classification metrics, their best use cases, limitations, and scales.
