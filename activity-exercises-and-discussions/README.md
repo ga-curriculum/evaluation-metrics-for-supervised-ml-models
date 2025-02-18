@@ -36,7 +36,35 @@ Below is a dataset containing **predicted labels**, **actual labels**, and **pro
   - False Negatives (FN)
 - Construct a confusion matrix using the predicted and actual labels and calculate Precision, Recall and F-1 Score
 
+<details>
+<summary>✅ Click for Solution</summary>
 
+**True Positives (TP):** Predicted label = 1 and Actual label = 1\
+      -   Samples: 1, 3, 6, 9\
+      -   **TP = 4**
+
+**True Negatives (TN):** Predicted label = 0 and Actual label = 0\
+    -   Samples: 2, 5, 8, 10\
+    -   **TN = 4**
+
+**False Positives (FP):** Predicted label = 1 but Actual label = 0\
+    -   Sample: 4\
+    -   **FP = 1**
+
+**False Negatives (FN):** Predicted label = 0 but Actual label = 1\
+    -   Sample: 7\
+    -   **FN = 1**
+
+**Confusion Matrix**
+
+Here's how the confusion matrix looks based on the values above:
+
+|  | **Predicted Positive** | **Predicted Negative** |
+| --- | --- | --- |
+| **Actual Positive** | TP = 4 | FN = 1 |
+| **Actual Negative** | FP = 1 | TN = 4 |
+
+</details>
 
 ## Discussion: Interpreting Regression Metrics
 ### Scenario
