@@ -18,7 +18,7 @@ microlesson02 = new Template.Microlesson {
 
 microlesson03 = new Template.Microlesson {
   friendlyName = "Hands-on: Regression Metrics"
-  dirName = "evaluation-metrics-for-classification-models"
+  dirName = "hands-on-regression-metrics"
   type = "Content"
   videoUrl = ""
 }
