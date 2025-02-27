@@ -9,16 +9,19 @@
     "type": "Lesson",
     "about": "This session explores crucial evaluation metrics for supervised machine learning models, focusing on methods to measure and interpret model performance effectively."
   },
-  "courses": [
+"courses": [
     {
       "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
       "microlessons": [
         {
           "friendlyName": "Model Evaluation Overview",
           "dirName": "model-evaluation-overview",
           "type": "Content",
           "skill": "",
-          "learningObjective": "Explain the need for evaluating ML models.",
+          "learningObjective": "",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 10
@@ -28,17 +31,17 @@
           "dirName": "hands-on-classification-metrics",
           "type": "Content",
           "skill": "",
-          "learningObjective": "Select appropriate metrics based on business needs and data characteristics.",
+          "learningObjective": "",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 25
         },
         {
           "friendlyName": "Hands-on: Regression Metrics",
-          "dirName": "evaluation-metrics-for-regression-models",
+          "dirName": "evaluation-metrics-for-classification-models",
           "type": "Content",
           "skill": "",
-          "learningObjective": "Evaluate and summarize the performance of classification models.",
+          "learningObjective": "",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 25
@@ -48,12 +51,33 @@
           "dirName": "case-study-discussion",
           "type": "Content",
           "skill": "",
-          "learningObjective": "Evaluate and summarize the performance of regression models.",
+          "learningObjective": "",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 30
         }
-      ]
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
     }
   ]
 }
