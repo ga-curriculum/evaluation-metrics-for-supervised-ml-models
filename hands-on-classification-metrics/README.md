@@ -1,105 +1,87 @@
 <h1>
   <span class="headline">Evaluation Metrics for Supervised ML Models</span>
-  <span class="subhead">Choosing the Right Evaluation Metrics</span>
+  <span class="subhead">Hands-on: Classification Metrics</span>
 </h1>
 
-**Learning objective:** By the end of this lesson, you'll be able to select appropriate evaluation metrics based on:
-- Business requirements and stakeholder needs.
-- The type of machine learning problem.
-- Dataset characteristics.
-- Error cost considerations.
 
-## Why Metrics Matter
+## Learning Objectives
+By the end of this lesson, students will be able to:
+- Compute key classification metrics such as **accuracy, precision, recall, and F1-score**.
+- Interpret these metrics to assess the performance of a classification model.
+- Apply Python’s `sklearn.metrics` module to evaluate a machine learning model.
 
-Evaluation metrics help us measure how well our machine learning models perform. Choosing the right metrics is essential because:
+---
 
-1. They guide model improvement.
-2. They help communicate results to stakeholders.
-3. They align model performance with business goals.
-4. They identify potential issues early.
+## Understanding Classification Metrics
 
-## Selecting Metrics Based on Business Requirements
+Classification models predict **categorical outcomes** (e.g., "spam" vs. "not spam"). Different metrics help us understand how well a model performs:
 
-Let's look at how different business needs influence metric selection:
+| **Metric**      | **Formula** | **Best Use Case** |
+|----------------|------------|------------------|
+| **Accuracy**   | \( \frac{TP + TN}{TP + TN + FP + FN} \) | Works well when classes are balanced. |
+| **Precision**  | \( \frac{TP}{TP + FP} \) | Important when false positives are costly (e.g., fraud detection). |
+| **Recall**     | \( \frac{TP}{TP + FN} \) | Important when missing positives is costly (e.g., disease detection). |
+| **F1-score**   | \( 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} \) | Best when both precision and recall are important. |
 
-### Example 1: Email Spam Detection
-- **Business Need:** Minimize legitimate emails marked as spam.
-- **Key Metric:** Precision.
-- **Why:** False positives (marking legitimate emails as spam) are more costly than false negatives.
+Where:
+- **TP (True Positive)** = Correct positive predictions.
+- **TN (True Negative)** = Correct negative predictions.
+- **FP (False Positive)** = Incorrectly predicted as positive.
+- **FN (False Negative)** = Incorrectly predicted as negative.
 
-### Example 2: Fraud Detection
-- **Business Need:** Catch as many fraudulent transactions as possible
-- **Key Metric:** Recall
-- **Why:** Missing fraud (false negatives) is more expensive than investigating non-fraud cases
+---
 
-### Example 3: Medical Diagnosis
-- **Business Need:** Balance between catching diseases and avoiding unnecessary tests.
-- **Key Metric:** F1 Score.
-- **Why:** Both false positives and false negatives have significant costs.
+## 🛠️ **Hands-On: Computing Classification Metrics in Python**
+We will use **scikit-learn** to evaluate a simple classification model.
 
-## Metric Selection Framework
+### **Step 1: Import Libraries**
+```python
+import numpy as np
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, classification_report
+```
 
-Follow these steps to choose appropriate metrics:
+### **Step 2: Create Sample Predictions**
+```python
+# True labels (actual outcomes)
+y_true = np.array([1, 0, 1, 1, 0, 1, 0, 0, 1, 0])
 
-1. **Identify the Problem Type**
-   - Classification: Accuracy, Precision, Recall, F1 Score.
-   - Regression: MAE, MSE, RMSE, R-squared.
+# Model's predicted labels
+y_pred = np.array([1, 0, 1, 0, 0, 1, 1, 0, 1, 0])
+```
 
-2. **Consider Data Characteristics**
-   - Balanced vs Imbalanced Classes.
-   - Presence of Outliers.
-   - Data Scale and Units.
+### **Step 3: Calculate Key Metrics**
+```python
+accuracy = accuracy_score(y_true, y_pred)
+precision = precision_score(y_true, y_pred)
+recall = recall_score(y_true, y_pred)
+f1 = f1_score(y_true, y_pred)
 
-3. **Assess Error Costs**
-   - Are false positives more costly?
-   - Are false negatives more costly?
-   - Are all errors equally important?
+print(f"Accuracy: {accuracy:.2f}")
+print(f"Precision: {precision:.2f}")
+print(f"Recall: {recall:.2f}")
+print(f"F1-score: {f1:.2f}")
+```
 
-4. **Align with Stakeholder Needs**
-   - Technical vs Non-technical audience.
-   - Required level of detail.
-   - Business KPIs.
+### **Step 4: Get a Full Report**
+```python
+print("\nClassification Report:\n")
+print(classification_report(y_true, y_pred))
+```
 
-## Common Scenarios and Recommended Metrics
+---
 
-| Scenario | Primary Metric | Supporting Metrics | Reason |
-|----------|---------------|-------------------|---------|
-| Customer Churn | Recall | F1 Score, ROC-AUC | Missing potential churners is costly |
-| Price Prediction | RMSE | MAE, R-squared | Large errors are particularly problematic |
-| Content Recommendation | Precision@K | MAP, NDCG | Focus on top recommendations |
-| Risk Assessment | F1 Score | Precision, Recall | Balance between risk identification and false alarms |
+## 🏉️ **Try It Yourself!**
+Modify `y_true` and `y_pred` to see how different predictions affect the metrics.  
+- What happens when **all predictions are correct**?  
+- What happens when the model **predicts only one class**?  
 
-## Practical Tips
+---
 
-1. **Use Multiple Metrics**
-   - Primary metric for optimization.
-   - Supporting metrics for comprehensive evaluation.
+## 🔍 **Key Takeaways**
+- **Accuracy** is not always reliable when dealing with imbalanced datasets.
+- **Precision** and **recall** offer deeper insights into model behavior.
+- **F1-score** balances precision and recall when both are equally important.
 
-2. **Consider Interpretability**
-   - MAE is easier to explain than RMSE.
-   - Accuracy is simpler to understand than ROC-AUC.
+---
 
-3. **Monitor Trade-offs**
-   - Precision vs Recall.
-   - Bias vs Variance.
-   - Complexity vs Interpretability.
-
-## Exercise: Metric Selection
-
-Consider this scenario:
-You're building a model to predict which loan applications should be approved.
-
-**Questions to Consider:**
-1. What are the costs of different types of errors?
-2. Which metrics would best capture these costs?
-3. How would you explain your metric choices to:
-   - The risk management team?
-   - The business stakeholders?
-   - The technical team?
-
-## Key Takeaways
-
-- Choose metrics that align with business goals.
-- Consider the costs of different types of errors.
-- Use multiple metrics for a complete evaluation.
-- Keep your audience in mind when reporting results. 
+**Next Steps**: Now that we've covered classification, let's move to evaluating regression models. 

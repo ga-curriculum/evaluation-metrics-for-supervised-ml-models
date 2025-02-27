@@ -16,10 +16,9 @@ This session explores crucial evaluation metrics for supervised machine learning
 
 | Lesson | Est. Delivery Time | Skills |
 |--------|-------------------|---------|
-| [Introduction to Model Evaluation](./introduction-to-model-evaluation/README.md) | 10 min | Explain the need for evaluating ML models.|
-| [Choosing the Right Evaluation Metrics](./choosing-evaluation-metrics/README.md) | 10 min | Select appropriate metrics based on business needs and data characteristics.|
-| [Evaluation Metrics for Classification Models](./evaluation-metrics-for-classification-models/README.md) | 30 min | Evaluate and summarize the performance of classification models.|
-| [Evaluation Metrics for Regression Models](./evaluation-metrics-for-regression-models/README.md) | 30 min | Evaluate and summarize the performance of regression models.|
-| [**Activity**: Exercises and Discussions](./activity-exercises-and-discussions/README.md) | 10 min | Skills to cover                |
+| [Model Evaluation Overview](./model-evaluation-overview/README.md) | 10 min | Explain the need for evaluating ML models.|
+| [Hands-on: Classification Metrics](./hands-on-classification-metrics/README.md) | 25 min | Select appropriate metrics based on business needs and data characteristics.|
+| [Hands-on: Regression Metrics](./evaluation-metrics-for-classification-models/README.md) | 25 min | Evaluate and summarize the performance of classification models.|
+| [Case Study & Discussion](./case-study-discussion/README.md) | 30 min | Evaluate and summarize the performance of regression models.|
 | **Total content**                                   | 1 hr 30 min |                                     |
 
