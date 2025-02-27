@@ -31,7 +31,7 @@ Where:
 
 ---
 
-## 🛠️ **Hands-On: Computing Classification Metrics in Python**
+## **Hands-On: Computing Classification Metrics in Python**
 We will use **scikit-learn** to evaluate a simple classification model.
 
 ### **Step 1: Import Libraries**
@@ -70,14 +70,14 @@ print(classification_report(y_true, y_pred))
 
 ---
 
-## 🏉️ **Try It Yourself!**
+## **Try It Yourself!**
 Modify `y_true` and `y_pred` to see how different predictions affect the metrics.  
 - What happens when **all predictions are correct**?  
 - What happens when the model **predicts only one class**?  
 
 ---
 
-## 🔍 **Key Takeaways**
+## **Key Takeaways**
 - **Accuracy** is not always reliable when dealing with imbalanced datasets.
 - **Precision** and **recall** offer deeper insights into model behavior.
 - **F1-score** balances precision and recall when both are equally important.
