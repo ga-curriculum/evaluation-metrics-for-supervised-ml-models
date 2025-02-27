@@ -13,7 +13,7 @@ By the end of this lesson, students will be able to:
 
 ---
 
-## 🏢 Real-World Scenario
+## Real-World Scenario
 Imagine you are a data scientist at a healthcare company developing two models:
 1. A **classification model** to detect whether a tumor is malignant or benign.
 2. A **regression model** to predict patient recovery time after surgery.
@@ -22,7 +22,7 @@ Your task is to evaluate both models and determine if they meet business require
 
 ---
 
-## 🔎 **Case Study: Classification Model (Tumor Detection)**
+## **Case Study: Classification Model (Tumor Detection)**
 You are given a dataset with tumor characteristics and a binary label (`1 = Malignant`, `0 = Benign`). The model’s predictions are:
 
 ### **Predicted vs. Actual Labels**
@@ -75,11 +75,7 @@ print(f"R-squared (R²): {r2:.2f}")
 
 ---
 
-## 💡 **Key Takeaways**
+## **Key Takeaways**
 - Different evaluation metrics highlight different aspects of model performance.
 - The best metric depends on the **business impact** and **data characteristics**.
 - Always interpret metrics in context before making adjustments.
-
----
-
-**Next Steps**: Now that we’ve analyzed model evaluation in real-world cases, let’s explore techniques to improve model performance.
