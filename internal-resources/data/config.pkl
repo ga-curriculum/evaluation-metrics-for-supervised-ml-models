@@ -4,7 +4,7 @@ import "microlessons_model_evaluation.pkl" as mls
 
 repo {
   friendlyName = "Model Evaluation Metrics"
-  name = "model-evaluation-metrics"
+  name = "evaluation-metrics-for-supervised-ml-models"
   type = "Lesson"
 }
 
