@@ -7,80 +7,53 @@
     "friendlyName": "Evaluation Metrics for Supervised ML Models",
     "name": "evaluation-metrics-for-supervised-ml-models",
     "type": "Lesson",
-    "about": "",
-    "starterCode": "",
-    "solutionCode": "",
-    "deployedSite": ""
+    "about": "This session explores crucial evaluation metrics for supervised machine learning models, focusing on methods to measure and interpret model performance effectively."
   },
   "courses": [
     {
       "name": "fallback",
-      "courseAcronym": "",
-      "courseFullName": "",
-      "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Introduction to Model Evaluation",
-          "dirName": "introduction-to-model-evaluation",
+          "friendlyName": "Model Evaluation Overview",
+          "dirName": "model-evaluation-overview",
           "type": "Content",
           "skill": "",
-          "learningObjective": "",
+          "learningObjective": "Explain the need for evaluating ML models.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
+          "estimatedDeliveryTimeInMinutes": 10
         },
         {
-          "friendlyName": "Evaluation Metrics for Classification Models",
-          "dirName": "evaluation-metrics-for-classification-models",
+          "friendlyName": "Hands-on: Classification Metrics",
+          "dirName": "hands-on-classification-metrics",
           "type": "Content",
           "skill": "",
-          "learningObjective": "",
+          "learningObjective": "Select appropriate metrics based on business needs and data characteristics.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
+          "estimatedDeliveryTimeInMinutes": 25
         },
         {
-          "friendlyName": "Evaluation Metrics for Regression Models",
+          "friendlyName": "Hands-on: Regression Metrics",
           "dirName": "evaluation-metrics-for-regression-models",
           "type": "Content",
           "skill": "",
-          "learningObjective": "",
+          "learningObjective": "Evaluate and summarize the performance of classification models.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
+          "estimatedDeliveryTimeInMinutes": 25
         },
         {
-          "friendlyName": "Activity: Exercises and Discussions",
-          "dirName": "activity-exercises-and-discussions",
+          "friendlyName": "Case Study & Discussion",
+          "dirName": "case-study-discussion",
           "type": "Content",
           "skill": "",
-          "learningObjective": "",
+          "learningObjective": "Evaluate and summarize the performance of regression models.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
+          "estimatedDeliveryTimeInMinutes": 30
         }
-      ],
-      "isHeaderShown": true,
-      "isHeaderModuleNavShown": true,
-      "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
-      "isHeaderMicrolessonVideoLinkShown": true,
-      "isHeaderNavSettingsShown": true,
-      "isFooterCopyrightShown": true,
-      "isFooterLessonNavShown": true,
-      "isStickyNavSettingShown": true,
-      "isStickyNavAllowed": true,
-      "isFixedNavAllowed": true,
-      "isStickyNavDefault": true,
-      "isStickyNavForcedDefault": false,
-      "isFixedNavForcedDefault": false,
-      "isDarkModeSettingShown": true,
-      "isDarkModeAllowed": true,
-      "isLightModeAllowed": true,
-      "isLightModeDefault": true,
-      "isLightModeForcedDefault": false,
-      "isDarkModeForcedDefault": false,
-      "isActivityTimeShown": true
+      ]
     }
   ]
 }
