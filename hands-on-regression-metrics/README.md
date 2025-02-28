@@ -3,6 +3,10 @@
   <span class="subhead">Hands-on: Regression Metrics</span>
 </h1>
 
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
 # Hands-on: Regression Metrics
 
 ## Learning Objective
@@ -19,10 +23,10 @@ Regression models predict **continuous values** (e.g., house prices, sales forec
 
 | **Metric**           | **Formula** | **Best Use Case** |
 |----------------------|------------|------------------|
-| **Mean Absolute Error (MAE)** | \( \frac{1}{n} \sum |y_{\text{true}} - y_{\text{pred}}| \) | Measures average absolute error. Good for easy interpretability. |
-| **Mean Squared Error (MSE)** | \( \frac{1}{n} \sum (y_{\text{true}} - y_{\text{pred}})^2 \) | Penalizes large errors more than MAE. Useful when large errors must be avoided. |
-| **Root Mean Squared Error (RMSE)** | \( \sqrt{MSE} \) | Similar to MSE, but easier to interpret in the same unit as the target variable. |
-| **R² (R-squared, Coefficient of Determination)** | \( 1 - \frac{\sum (y_{\text{true}} - y_{\text{pred}})^2}{\sum (y_{\text{true}} - \bar{y})^2} \) | Measures how well the model explains variance in the data. 1 = perfect fit, 0 = poor fit. |
+| **Mean Absolute Error (MAE)** | $ \frac{1}{n} \sum $| Measures average absolute error. Good for easy interpretability. |
+| **Mean Squared Error (MSE)** | $ \frac{1}{n} \sum (y_{\text{true}} - y_{\text{pred}})^2 $ | Penalizes large errors more than MAE. Useful when large errors must be avoided. |
+| **Root Mean Squared Error (RMSE)** | $ \sqrt{\text{MSE}} $ | Similar to MSE, but easier to interpret in the same unit as the target variable. |
+| **R² (R-squared, Coefficient of Determination)** | $ 1 - \frac{\sum (y_{\text{true}} - y_{\text{pred}})^2}{\sum (y_{\text{true}} - \bar{y})^2} $ | Measures how well the model explains variance in the data. 1 = perfect fit, 0 = poor fit. |
 
 ---
 
