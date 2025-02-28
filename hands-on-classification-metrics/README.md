@@ -3,6 +3,10 @@
   <span class="subhead">Hands-on: Classification Metrics</span>
 </h1>
 
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
 
 ## Learning Objectives
 By the end of this lesson, students will be able to:
@@ -18,7 +22,7 @@ Classification models predict **categorical outcomes** (e.g., "spam" vs. "not sp
 
 | **Metric**      | **Formula** | **Best Use Case** |
 |----------------|------------|------------------|
-| **Accuracy**   | \( \frac{TP + TN}{TP + TN + FP + FN} \) | Works well when classes are balanced. |
+| **Accuracy**   | $$ \( \frac{TP + TN}{TP + TN + FP + FN} \) $$ | Works well when classes are balanced. |
 | **Precision**  | \( \frac{TP}{TP + FP} \) | Important when false positives are costly (e.g., fraud detection). |
 | **Recall**     | \( \frac{TP}{TP + FN} \) | Important when missing positives is costly (e.g., disease detection). |
 | **F1-score**   | \( 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} \) | Best when both precision and recall are important. |
