@@ -22,10 +22,10 @@ Classification models predict **categorical outcomes** (e.g., "spam" vs. "not sp
 
 | **Metric**      | **Formula** | **Best Use Case** |
 |----------------|------------|------------------|
-| **Accuracy**   | $$ \( \frac{TP + TN}{TP + TN + FP + FN} \) $$ | Works well when classes are balanced. |
-| **Precision**  | \( \frac{TP}{TP + FP} \) | Important when false positives are costly (e.g., fraud detection). |
-| **Recall**     | \( \frac{TP}{TP + FN} \) | Important when missing positives is costly (e.g., disease detection). |
-| **F1-score**   | \( 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} \) | Best when both precision and recall are important. |
+| **Accuracy**   | $$ \frac{TP + TN}{TP + TN + FP + FN} $$ | Works well when classes are balanced. |
+| **Precision**  | $$ \frac{TP}{TP + FP} $$ | Important when false positives are costly (e.g., fraud detection). |
+| **Recall**     | $$ \frac{TP}{TP + FN} $$ | Important when missing positives is costly (e.g., disease detection). |
+| **F1-score**   | $$ 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} $$ | Best when both precision and recall are important. |
 
 Where:
 - **TP (True Positive)** = Correct positive predictions.
