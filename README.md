@@ -5,9 +5,9 @@
 
 ## About
 
-This module provides a **hands-on approach** to evaluating supervised machine learning models. Learner will explore essential evaluation metrics and learn how to interpret them to enhance model performance. Through coding exercises and case studies, learner will develop a strong foundation in selecting the right metrics based on the business and data context.
+This module provides a **hands-on approach** to evaluating supervised machine learning models. Students will explore essential evaluation metrics and learn how to interpret them to enhance model performance. Through coding exercises and case studies, student will develop a strong foundation in selecting the right metrics based on the business and data context.
 
-By the end of this module, learner will be able to:
+By the end of this module, student will be able to:
 - Explain the importance of model evaluation in improving decision-making and predictive accuracy.
 - Compute and interpret key classification and regression metrics, including accuracy, precision, recall, F1-score, mean squared error, and R-squared.
 - Apply appropriate evaluation techniques to real-world machine learning scenarios.
